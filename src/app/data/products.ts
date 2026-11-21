@@ -182,7 +182,7 @@ export const PRODUCTS: Product[] = [
         priceRange: '35.000đ / kg',
         origin: 'Quảng Ngãi, Việt Nam',
         shortDesc: 'Đường phèn vàng hổ phách, kết tinh thành khối, ngọt thanh.',
-        fullDesc: 'Đường phèn Quảng Ngãi làm từ mía, kết tinh thành khối lớn màu vàng như mật ong. Viên đường khô, giòn, ít vụn, nấu lên có vị ngọt dịu và mùi mía nhẹ. Quán tàu hũ, quán chè hay dùng để nước đường thơm và không gắt.',
+        fullDesc: 'Đường phèn Quảng Ngãi kết tinh thành khối lớn màu vàng như mật ong. Viên đường khô, giòn, ít vụn, nấu lên có vị ngọt dịu và thơm nhẹ. Quán tàu hũ, quán chè hay dùng để nước đường thơm và không gắt.',
         specs: ['Kết tinh khối, màu vàng tự nhiên', 'Đóng gói: Từ bao 10kg trở lên'],
         uses: ['Nấu nước đường tàu hũ, tàu hủ nước đường gừng', 'Nấu chè hạt sen, chè đậu xanh, sâm bổ lượng', 'Chưng yến, chưng lê'],
         images: [
