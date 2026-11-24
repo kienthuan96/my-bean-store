@@ -14,11 +14,11 @@ export const PRODUCTS: Product[] = [
     {
         id: 'dau-xanh-troc-vo',
         name: 'Đậu Xanh Tróc Vỏ',
-        priceRange: '46.000đ / kg',
+        priceRange: '42.000đ - 45.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Đậu xanh đãi sạch vỏ, hạt vàng ươm, bùi thơm.',
         fullDesc: 'Đậu xanh đãi sạch vỏ chọn lọc, hạt vàng tươi, không lẫn tạp chất. Thích hợp làm nhân bánh, nấu chè, làm đậu xanh đánh.',
-        specs: ['Đãi sạch vỏ, vàng tươi', 'Đóng gói: Từ bao 10kg trở lên'],
+        specs: ['Đãi sạch vỏ, vàng tươi', 'Loại 1 (bao vàng): 45.000đ/kg; loại 2 (bao trắng): 42.000đ/kg', 'Đóng gói: Từ bao 10kg trở lên'],
         uses: ['Làm nhân bánh trung thu, bánh chưng', 'Nấu chè đậu xanh đánh', 'Làm bánh xèo, chè trôi nước'],
         images: [
             '/products/dau-xanh-troc-vo.jpg',
@@ -56,7 +56,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 'dau-phong-rang',
         name: 'Đậu Phộng Rang',
-        priceRange: '55.000đ - 60.000đ / kg',
+        priceRange: '50.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Đậu phộng hạt đều chọn lọc, chuyên dùng làm đậu rang tỏi ớt, rang muối.',
         fullDesc: 'Đậu phộng hạt chọn lọc kỹ, vỏ lụa đẹp, ruột chắc ngọt. Rất phù hợp cho các quán ăn, xưởng chế biến đậu phộng rang tỏi ớt, làm kẹo thốt nốt.',
@@ -83,7 +83,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 'dau-den',
         name: 'Đậu Đen Xanh Lòng',
-        priceRange: '52.000đ - 55.000đ / kg',
+        priceRange: '65.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Đậu đen xanh lòng chuẩn, vỏ mỏng, ruột xanh béo thơm.',
         fullDesc: 'Đậu đen xanh lòng hạt nhỏ vừa, vỏ đen bóng, cắn ra ruột màu xanh nhạt đặc trưng. Dùng nhiều trong Đông y, nấu chè giải nhiệt hoặc làm trà đậu đen rang.',
@@ -110,7 +110,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 'dau-nanh',
         name: 'Đậu Nành (Đậu Tương)',
-        priceRange: '28.000đ - 30.000đ / kg',
+        priceRange: '22.000đ - 30.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Đậu nành hạt vàng mẩy, giàu đạm. Chuyên làm sữa, đậu hũ.',
         fullDesc: 'Đậu nành chọn lọc hạt mẩy vàng, giàu hàm lượng protein. Phù hợp cho lò làm đậu hũ, cơ sở sản xuất sữa đậu nành hoặc ép dầu.',
@@ -151,11 +151,11 @@ export const PRODUCTS: Product[] = [
     {
         id: 'me-den',
         name: 'Mè Đen (Vừng Đen)',
-        priceRange: '125.000đ / kg',
+        priceRange: '80.000đ - 130.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Mè đen nguyên hạt, giàu dinh dưỡng, mẩy đen bóng.',
         fullDesc: 'Mè đen thuần chủng hạt nhỏ bùi thơm, hàm lượng dầu cao. Dùng nhiều trong làm sữa hạt, nấu chè mè đen, làm muối vừng hoặc ép dầu mè.',
-        specs: ['Mè thuần không nhuộm', 'Đóng gói: Từ bao 10kg trở lên'],
+        specs: ['Mè thuần không nhuộm', 'Mè đen Việt Nam: 130.000đ/kg; mè đen nhập khẩu: 80.000đ/kg', 'Đóng gói: Từ bao 10kg trở lên'],
         uses: ['Nấu chè mè đen (chí mà phủ)', 'Làm sữa hạt mè đen dinh dưỡng', 'Làm muối vừng, rắc bánh quy/bánh mì'],
         images: [
             '/products/me-den.jpeg',
