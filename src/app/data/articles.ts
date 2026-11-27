@@ -186,7 +186,7 @@ export const ARTICLES: Article[] = [
     description:
       'Cách chọn đậu xanh tróc vỏ làm nhân bánh, nên hấp hay nấu, cách sên nhân mịn. Đậu xanh tróc vỏ và mè sỉ cho tiệm bánh tại Chợ Lớn.',
     published: '2026-11-17',
-    image: '/products/dau-xanh-troc-vo.jpg',
+    image: '/products/dau-xanh-troc-vo-ngang.jpg',
     intro: [
       'Nhân đậu xanh đẹp là nhân vàng đều, mịn, không lợn cợn vỏ. Sên xong nhân dẻo mà không chảy dầu.',
       'Muốn được vậy thì tiệm bánh phải bắt đầu từ hạt đậu.',
@@ -350,7 +350,7 @@ export const ARTICLES: Article[] = [
     description:
       "Đông chí năm 2026 rơi vào thứ Ba, 22/12. Cách chọn đậu xanh tróc vỏ làm nhân chè trôi nước và đường phèn nấu nước gừng cho quán chè, gia đình. Nguyên liệu sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-11-27',
-    image: "/products/dau-xanh-troc-vo.jpg",
+    image: "/products/dau-xanh-troc-vo-ngang.jpg",
     intro: [
       "Đông chí năm nay rơi vào thứ Ba, 22/12/2026. Ở Chợ Lớn, nhiều gia đình người Hoa nấu chè trôi nước, còn gọi là thang viên, để cúng và ăn mừng đoàn viên.",
       "Quán chè cũng bán chè trôi nước nhiều hơn trong dịp này. Bài này chỉ cách chọn đậu xanh làm nhân và đường phèn nấu nước để chuẩn bị hàng sớm.",
@@ -397,6 +397,253 @@ export const ARTICLES: Article[] = [
     ],
     ctaLead: "Kho Nông Sản Đậu bán sỉ đậu xanh tróc vỏ, đường phèn Quảng Ngãi và mè cho quán chè tại Chợ Lớn, TP.HCM.",
     productIds: ["dau-xanh-troc-vo", "duong-phen-quang-ngai", "me-trang"],
+  },
+  {
+    slug: "dau-xanh-goi-banh-chung",
+    title: "Đậu xanh gói bánh chưng Tết: chọn loại nào, ngâm bao lâu cho nhân bùi",
+    description:
+      "Gói bánh chưng Tết 2027 nên dùng đậu xanh tróc vỏ hay cà vỏ. Cách chọn hạt, thời gian ngâm và lượng đậu cho mỗi bánh. Đậu xanh sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-11-28',
+    image: "/products/dau-xanh-troc-vo-ngang.jpg",
+    intro: [
+      "Tết Nguyên đán 2027 rơi vào thứ Bảy, ngày 6/2/2027. Nhà gói bánh chưng và cơ sở làm bánh bán Tết thường chuẩn bị nguyên liệu từ đầu tháng Chạp.",
+      "Nhân đậu xanh quyết định bánh có bùi, có mịn hay không. Bài này chỉ cách chọn đậu xanh gói bánh chưng và cách sơ chế cho nhân thơm, không sượng.",
+    ],
+    sections: [
+      {
+        heading: "Gói bánh chưng dùng đậu xanh loại nào",
+        paragraphs: [
+          "Phần lớn nhà gói bánh dùng đậu xanh tróc vỏ. Hạt đã sạch vỏ, màu vàng, chỉ cần ngâm rồi gói, không mất công đãi vỏ.",
+          "Đậu xanh cà vỏ cũng gói được. Hạt còn chút vỏ nên phải ngâm rồi đãi lại cho sạch. Nhân bánh sẽ có màu ngà hơn.",
+          "Đậu xanh nguyên hạt ít dùng gói bánh chưng. Hạt còn nguyên vỏ, phải cà và đãi rất lâu.",
+        ],
+      },
+      {
+        heading: "Chọn hạt",
+        paragraphs: [
+          "Hạt đậu ngon có màu vàng tươi, khô, đều hạt, có mùi thơm nhẹ của đậu. Bạn tránh hạt xỉn màu, có mùi ẩm hoặc có mọt.",
+          "Hạt mới vụ nấu mau bở và thơm hơn. Hạt để lâu thường cứng, gói bánh dễ bị sượng nhân.",
+          "Gói số lượng nhiều thì nên lấy cùng một lô hàng. Hạt cùng lô chín đều, bánh nào cũng giống bánh nào.",
+        ],
+      },
+      {
+        heading: "Ngâm và trộn đậu",
+        paragraphs: [
+          "Bạn vo đậu vài lần cho sạch bụi, rồi ngâm nước lạnh khoảng 4 đến 6 tiếng. Hạt bóp nhẹ thấy mềm là được.",
+          "Ngâm quá lâu thì hạt dễ chua, nhất là ngày trời nóng. Ngâm xong bạn vớt ra để thật ráo nước.",
+          "Trộn đậu với chút muối và tiêu trước khi gói. Có nhà nắm đậu thành nắm tròn để xếp nhân cho gọn.",
+        ],
+      },
+      {
+        heading: "Mỗi bánh cần bao nhiêu đậu",
+        paragraphs: [
+          "Một bánh chưng vuông cỡ vừa thường dùng khoảng 150 đến 200g đậu xanh tróc vỏ. Bánh to hay bánh tét dài thì cần nhiều hơn.",
+          "Bạn tính số bánh định gói rồi nhân lên để biết cần lấy bao nhiêu ký đậu. Nên lấy dư một ít để phòng hao hụt khi đãi.",
+        ],
+      },
+      {
+        heading: "Cơ sở gói bánh bán Tết",
+        paragraphs: [
+          "Những tuần cuối năm, nhu cầu đậu xanh tăng mạnh. Cơ sở gói bánh nên đặt hàng sớm để có đủ hàng cùng lô.",
+          "Bạn có thể lấy thử một ít, gói vài bánh, thấy nhân vừa ý rồi mới lấy số lượng lớn.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Đậu xanh gói bánh chưng có cần hấp chín trước không?",
+        answer: "Không cần. Bánh chưng luộc nhiều giờ nên đậu chín trong bánh. Bạn chỉ cần ngâm đủ thời gian.",
+      },
+      {
+        question: "Gói bánh chưng nên dùng đậu xanh tróc vỏ hay cà vỏ?",
+        answer: "Đậu xanh tróc vỏ tiện hơn vì không phải đãi vỏ, nhân vàng đẹp. Đậu cà vỏ cũng được nhưng phải đãi lại.",
+      },
+      {
+        question: "Tết 2027 là ngày nào?",
+        answer: "Mùng 1 Tết Nguyên đán 2027 là thứ Bảy, ngày 6/2/2027 dương lịch.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đậu xanh tróc vỏ, cà vỏ cho cơ sở gói bánh Tết tại TP.HCM.",
+    productIds: ["dau-xanh-troc-vo", "dau-xanh-ca-co-vo"],
+  },
+  {
+    slug: "dau-xanh-nguyen-hat",
+    title: "Đậu xanh nguyên hạt: cách chọn hạt ngon và những món nên nấu",
+    description:
+      "Đậu xanh nguyên hạt là gì, chọn hạt mới thế nào, nấu món gì. Giá đậu xanh nguyên hạt sỉ tính theo những gì. Đậu xanh sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-11-28',
+    image: "/products/dau-xanh-hat.jpg",
+    intro: [
+      "Đậu xanh nguyên hạt là hạt đậu xanh còn nguyên vỏ xanh, chưa cà, chưa tách. Đây là dạng đậu xanh dùng nhiều nhất trong bếp quán và cơ sở làm giá.",
+      "Bài này chỉ cách chọn đậu xanh nguyên hạt và những món hợp với loại đậu này.",
+    ],
+    sections: [
+      {
+        heading: "Đậu xanh nguyên hạt khác đậu cà vỏ, tróc vỏ thế nào",
+        paragraphs: [
+          "Đậu xanh nguyên hạt còn đủ vỏ, hạt tròn, màu xanh. Nấu lên hạt giữ hình, vị bùi và hơi ngọt.",
+          "Đậu xanh cà vỏ đã được cà vỡ đôi, còn một phần vỏ. Đậu xanh tróc vỏ đã bỏ hết vỏ, hạt màu vàng.",
+          "Món cần hạt còn nguyên thì dùng đậu nguyên hạt. Món cần nhân mịn thì dùng đậu tróc vỏ.",
+        ],
+      },
+      {
+        heading: "Chọn hạt ngon",
+        paragraphs: [
+          "Hạt mới có vỏ xanh bóng, căng, to đều. Hạt để lâu vỏ xỉn, nhăn, nấu lâu mềm.",
+          "Bạn bốc một nắm xem có lẫn sạn, hạt lép, hạt mọt không. Hạt tốt cầm lên thấy khô, không có mùi ẩm.",
+          "Muốn làm giá thì nên thử ủ một ít trước. Hạt nảy mầm đều thì mới lấy số lượng lớn.",
+        ],
+      },
+      {
+        heading: "Những món nên nấu",
+        paragraphs: [
+          "Chè đậu xanh nguyên hạt, chè đậu xanh phổ tai, chè đậu xanh nước cốt dừa là những món quán chè bán quanh năm.",
+          "Cháo đậu xanh, xôi đậu xanh nguyên hạt, sữa đậu xanh cũng hợp loại hạt này.",
+          "Cơ sở làm giá đỗ dùng đậu xanh nguyên hạt để ủ mầm. Hạt mới, đều hạt thì giá lên mập và ít hư.",
+        ],
+      },
+      {
+        heading: "Giá đậu xanh nguyên hạt sỉ tính theo gì",
+        paragraphs: [
+          "Giá thay đổi theo vụ mùa và từng đợt hàng. Hạt mới vụ, to đều, ít lép thường cao hơn hạt cũ.",
+          "Giá còn tùy số lượng mỗi lần lấy. Lấy càng nhiều, giá mỗi ký càng tốt.",
+          "Cửa hàng không niêm yết giá trên bài viết vì giá đổi theo từng đợt hàng. Bạn nhắn Zalo để nhận giá đúng ngày.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Đậu xanh nguyên hạt có cần ngâm trước khi nấu không?",
+        answer: "Nên ngâm khoảng 2 đến 4 tiếng. Đậu ngâm rồi nấu nhanh mềm và chín đều hơn.",
+      },
+      {
+        question: "Đậu xanh nguyên hạt nấu chè có bị nát không?",
+        answer: "Hạt mới, nấu lửa vừa và ít khuấy thì hạt mềm mà vẫn giữ hình.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đậu xanh nguyên hạt, cà vỏ, tróc vỏ cho quán chè tại TP.HCM.",
+    productIds: ["dau-xanh-hat", "dau-xanh-ca-co-vo", "dau-xanh-troc-vo"],
+  },
+  {
+    slug: "me-den-nau-che",
+    title: "Mè đen nấu chè: chọn mè đen Việt Nam hay mè nhập khẩu, cách nhận biết mè nhuộm",
+    description:
+      "Quán chè nên chọn mè đen Việt Nam hay mè nhập khẩu. Cách nhận biết mè nhuộm, cách rang và nấu chè mè đen sánh mịn. Mè đen sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-11-28',
+    image: "/products/me-den.jpeg",
+    intro: [
+      "Chè mè đen ngon cần mè thơm, béo và sạch. Mè chọn sai thì chè nhạt mùi, có khi còn phai màu đen ra nồi.",
+      "Bài này giúp bạn chọn mè đen nấu chè và tránh mua phải mè nhuộm.",
+    ],
+    sections: [
+      {
+        heading: "Mè đen Việt Nam và mè đen nhập khẩu",
+        paragraphs: [
+          "Mè đen Việt Nam được nhiều quán chè chọn vì rang lên thơm đậm và béo. Giá mè Việt thường cao hơn mè nhập khẩu.",
+          "Mè đen nhập khẩu có giá mềm hơn. Quán nấu số lượng lớn hay làm món trộn nhiều nguyên liệu thường dùng loại này.",
+          "Nhiều quán trộn hai loại để cân giữa mùi thơm và giá vốn. Bạn nên nấu thử từng loại rồi chọn tỉ lệ hợp với khách của quán.",
+        ],
+      },
+      {
+        heading: "Cách nhận biết mè nhuộm",
+        paragraphs: [
+          "Mè đen thật có màu đen tự nhiên, không đều tuyệt đối, có hạt hơi nâu. Mè nhuộm thường đen bóng đều một màu.",
+          "Bạn lấy một nhúm mè chà mạnh giữa hai lòng bàn tay có chút nước. Tay bị đen nhiều là dấu hiệu mè có thể đã nhuộm.",
+          "Ngâm mè vào chén nước trong. Mè thật làm nước hơi đục nhẹ. Nước chuyển đen đậm ngay thì không nên dùng.",
+        ],
+      },
+      {
+        heading: "Rang mè cho thơm",
+        paragraphs: [
+          "Bạn đãi mè cho sạch sạn, để ráo, rồi rang lửa nhỏ và đảo đều tay.",
+          "Mè nổ lách tách và dậy mùi thơm là được. Rang lửa lớn dễ khét, chè sẽ bị đắng.",
+        ],
+      },
+      {
+        heading: "Nấu chè mè đen sánh mịn",
+        paragraphs: [
+          "Xay mè đã rang với nước cho thật mịn, rồi lọc qua rây để chè không bị lợn cợn.",
+          "Nấu lửa nhỏ, khuấy đều, tạo sánh bằng bột năng hoặc bột sắn dây pha loãng. Nêm đường và chút muối khi chè gần xong.",
+          "Quán nấu mỗi ngày nên rang mè một lần dùng trong vài ngày. Mè rang để lâu sẽ mất mùi thơm.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Mè đen nấu chè có cần rang không?",
+        answer: "Nên rang. Mè rang chín mới dậy mùi thơm và béo, chè ngon hơn hẳn mè sống.",
+      },
+      {
+        question: "Mè đen bảo quản thế nào?",
+        answer: "Để mè trong hũ hoặc túi kín, nơi khô mát. Mè đã rang nên dùng hết trong vài ngày.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ mè đen Việt Nam, mè nhập khẩu và mè trắng tại TP.HCM. Mè thuần, không nhuộm.",
+    productIds: ["me-den", "me-trang"],
+  },
+  {
+    slug: "dau-den-xanh-long",
+    title: "Đậu đen xanh lòng là gì? Cách nhận biết và nấu chè, rang trà đậu đen",
+    description:
+      "Đậu đen xanh lòng khác đậu đen lòng trắng thế nào. Cách nhận biết hạt, nấu chè và rang trà đậu đen. Đậu đen sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-11-28',
+    image: "/products/dau-den-xanh-long-ngang.jpg",
+    intro: [
+      "Đậu đen xanh lòng là loại đậu đen vỏ đen bóng, cắn ra ruột màu xanh. Loại này được quán chè và người rang trà đậu đen chuộng nhất.",
+      "Bài này chỉ cách nhận biết đậu đen xanh lòng và cách dùng cho từng món.",
+    ],
+    sections: [
+      {
+        heading: "Đậu đen xanh lòng và đậu đen lòng trắng",
+        paragraphs: [
+          "Hai loại nhìn bên ngoài khá giống nhau, đều vỏ đen. Khác nhau ở phần ruột bên trong hạt.",
+          "Đậu đen xanh lòng có ruột màu xanh nhạt. Nấu lên bùi, thơm, nước chè có màu tím đẹp.",
+          "Đậu đen lòng trắng có ruột màu trắng ngà. Loại này thường rẻ hơn, hay dùng nấu xôi hoặc món mặn.",
+        ],
+      },
+      {
+        heading: "Cách nhận biết hạt thật",
+        paragraphs: [
+          "Bạn cắn đôi hoặc cắt đôi vài hạt. Ruột xanh đều là đậu xanh lòng. Ruột trắng là loại lòng trắng.",
+          "Hạt tốt có vỏ đen bóng tự nhiên, hạt chắc, ít hạt lép, không có mọt.",
+          "Ngâm thử một ít trong nước. Nước hơi tím là bình thường. Nước đen kịt ngay thì nên hỏi lại nguồn hàng.",
+        ],
+      },
+      {
+        heading: "Nấu chè đậu đen",
+        paragraphs: [
+          "Bạn ngâm đậu khoảng 4 đến 6 tiếng, rồi nấu lửa vừa đến khi hạt mềm.",
+          "Cho đường khi hạt đã mềm. Cho đường sớm thì vỏ đậu khó mềm và hạt dễ cứng.",
+          "Nấu chè đậu đen với đường phèn cho vị ngọt thanh, nước chè trong hơn.",
+        ],
+      },
+      {
+        heading: "Rang trà đậu đen",
+        paragraphs: [
+          "Đậu đen xanh lòng rang lên có mùi thơm rõ hơn loại lòng trắng. Vì vậy người rang trà thường chọn loại này.",
+          "Bạn rửa sạch, để thật khô, rồi rang lửa nhỏ đến khi vỏ nứt nhẹ và dậy mùi thơm. Đậu rang xong để nguội rồi cho vào hũ kín.",
+        ],
+      },
+      {
+        heading: "Quán chè lấy số lượng lớn",
+        paragraphs: [
+          "Quán nấu chè mỗi ngày nên lấy hàng cùng lô để màu và độ mềm giữa các nồi giống nhau.",
+          "Bạn có thể lấy thử một ít, nấu một nồi rồi mới lấy số lượng lớn.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Làm sao biết đậu đen là loại xanh lòng?",
+        answer: "Cắn hoặc cắt đôi hạt. Ruột màu xanh nhạt là đậu đen xanh lòng.",
+      },
+      {
+        question: "Nấu chè đậu đen có cần ngâm không?",
+        answer: "Nên ngâm 4 đến 6 tiếng. Đậu ngâm rồi nấu nhanh mềm và chín đều.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đậu đen xanh lòng và đường phèn Quảng Ngãi tại TP.HCM.",
+    productIds: ["dau-den", "duong-phen-quang-ngai"],
   },
 ];
 
