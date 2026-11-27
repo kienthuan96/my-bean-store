@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { PRODUCTS } from '../../data/products';
+import { getArticlesForProduct } from '../../data/articles';
 import { PHONE_NUMBER, SITE_URL } from '../../data/site';
 import { buildBreadcrumbJsonLd, buildProductJsonLd } from '../../lib/seo';
 import JsonLd from '../../../../components/JsonLd';
@@ -66,6 +67,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
   }
 
   const productUrl = `${SITE_URL}/products/${product.id}`;
+  const articles = getArticlesForProduct(product.id);
 
   return (
     <main id="main">
@@ -143,7 +145,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
           <dl className="facts">
             <div className="facts__row">
               <dt>Chính sách sỉ</dt>
-              <dd>Nhận đơn từ 30kg, giá sỉ tốt nhất cho đơn trên 50kg</dd>
+              <dd>Lấy thử từ 20kg, giá sỉ tốt nhất cho đơn từ 50kg</dd>
             </div>
             <div className="facts__row">
               <dt>Điều kiện giao</dt>
@@ -179,6 +181,19 @@ export default async function ProductDetailPage({ params }: PageProps) {
               </ul>
             </div>
           </div>
+
+          {articles.length > 0 && (
+            <div className="related">
+              <h2>Bài viết liên quan</h2>
+              <ul className="related__list">
+                {articles.map((a) => (
+                  <li key={a.slug}>
+                    <Link href={`/kien-thuc/${a.slug}`}>{a.title}</Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           <p className="back">
             <Link href="/">Quay lại xem tất cả các loại đậu</Link>

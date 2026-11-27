@@ -1,0 +1,158 @@
+import { notFound } from 'next/navigation';
+import Image from 'next/image';
+import Link from 'next/link';
+import type { Metadata } from 'next';
+import { ARTICLES, ARTICLE_CTA, getArticle } from '../../data/articles';
+import { PRODUCTS } from '../../data/products';
+import { BRAND_NAME, SITE_URL } from '../../data/site';
+import JsonLd from '../../../../components/JsonLd';
+import { PhoneButton, ZaloButton } from '../../../../components/ContactButtons';
+
+interface PageProps {
+  params: Promise<{ slug: string }>;
+}
+
+export function generateStaticParams() {
+  return ARTICLES.map((article) => ({ slug: article.slug }));
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const article = getArticle(slug);
+  if (!article) return {};
+
+  const url = `${SITE_URL}/kien-thuc/${article.slug}`;
+  return {
+    title: article.title,
+    description: article.description,
+    alternates: { canonical: url },
+    robots: { index: true, follow: true },
+    openGraph: {
+      type: 'article',
+      locale: 'vi_VN',
+      url,
+      siteName: BRAND_NAME,
+      title: article.title,
+      description: article.description,
+      publishedTime: article.published,
+      images: [{ url: article.image, width: 800, height: 600 }],
+    },
+  };
+}
+
+export default async function ArticlePage({ params }: PageProps) {
+  const { slug } = await params;
+  const article = getArticle(slug);
+  if (!article) notFound();
+
+  const url = `${SITE_URL}/kien-thuc/${article.slug}`;
+  const products = PRODUCTS.filter((p) => article.productIds.includes(p.id));
+
+  const articleJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: article.title,
+    description: article.description,
+    image: `${SITE_URL}${article.image}`,
+    datePublished: article.published,
+    dateModified: article.published,
+    mainEntityOfPage: url,
+    author: { '@type': 'Organization', name: BRAND_NAME, url: SITE_URL },
+    publisher: { '@type': 'Organization', name: BRAND_NAME, url: SITE_URL },
+  };
+
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: SITE_URL },
+      { '@type': 'ListItem', position: 2, name: 'Kiến thức', item: `${SITE_URL}/kien-thuc` },
+      { '@type': 'ListItem', position: 3, name: article.title, item: url },
+    ],
+  };
+
+  return (
+    <main id="main">
+      <JsonLd data={articleJsonLd} />
+      <JsonLd data={breadcrumbJsonLd} />
+
+      <nav className="crumbs" aria-label="Đường dẫn">
+        <ol className="wrap crumbs__list">
+          <li><Link href="/">Trang chủ</Link></li>
+          <li aria-hidden="true">/</li>
+          <li><Link href="/kien-thuc">Kiến thức</Link></li>
+          <li aria-hidden="true">/</li>
+          <li className="crumbs__here" aria-current="page">{article.title}</li>
+        </ol>
+      </nav>
+
+      <article className="section">
+        <div className="wrap post">
+          <h1 className="post__title">{article.title}</h1>
+
+          <div className="frame post__photo">
+            <Image
+              src={article.image}
+              alt={article.title}
+              width={800}
+              height={600}
+              sizes="(max-width: 760px) 100vw, 720px"
+              loading="eager"
+              fetchPriority="high"
+            />
+          </div>
+
+          {article.intro.map((text, idx) => (
+            <p className="post__lead" key={idx}>{text}</p>
+          ))}
+
+          {article.sections.map((section) => (
+            <section key={section.heading}>
+              <h2>{section.heading}</h2>
+              {section.paragraphs.map((text, idx) => (
+                <p key={idx}>{text}</p>
+              ))}
+            </section>
+          ))}
+
+          <section>
+            <h2>Câu hỏi thường gặp</h2>
+            {article.faq.map((item) => (
+              <div className="post__faq" key={item.question}>
+                <h3>{item.question}</h3>
+                <p>{item.answer}</p>
+              </div>
+            ))}
+          </section>
+
+          <aside className="post__cta" aria-label="Mua đậu sỉ">
+            <h2>Mua đậu sỉ ở Chợ Lớn</h2>
+            <p>{article.ctaLead}</p>
+            {ARTICLE_CTA.map((text, idx) => (
+              <p key={idx}>{text}</p>
+            ))}
+            {products.length > 0 && (
+              <p>
+                Xem hàng:{' '}
+                {products.map((p, idx) => (
+                  <span key={p.id}>
+                    {idx > 0 && ', '}
+                    <Link href={`/products/${p.id}`}>{p.name}</Link>
+                  </span>
+                ))}
+              </p>
+            )}
+            <div className="post__acts">
+              <ZaloButton className="btn btn--ink">Nhắn Zalo báo giá</ZaloButton>
+              <PhoneButton className="btn">Gọi 0933650317</PhoneButton>
+            </div>
+          </aside>
+
+          <p className="back">
+            <Link href="/kien-thuc">Xem các bài kiến thức khác</Link>
+          </p>
+        </div>
+      </article>
+    </main>
+  );
+}

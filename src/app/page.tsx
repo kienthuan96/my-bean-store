@@ -99,8 +99,8 @@ export default function HomePage() {
 
           <div className="terms">
             <div className="terms__cell terms__cell--a">
-              <p className="terms__fig">30kg</p>
-              <p className="terms__label">Nhận đơn từ 30kg</p>
+              <p className="terms__fig">20kg</p>
+              <p className="terms__label">Lấy thử từ 20kg</p>
             </div>
             <div className="terms__cell terms__cell--b">
               <p className="terms__fig">50kg</p>

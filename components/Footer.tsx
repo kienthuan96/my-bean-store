@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { ADDRESS_FULL, EMAIL, FACEBOOK_LINK, PHONE_NUMBER } from '../src/app/data/site';
 import { ZaloButton } from './ContactButtons';
 
@@ -13,8 +14,8 @@ const PURCHASE_POLICIES = [
   'Thanh toán khi nhận hàng (COD)',
   'Chính sách đổi trả linh hoạt',
   'Kiểm tra hàng trước khi thanh toán',
-  'Nhận đơn từ 30kg',
-  'Giá sỉ tốt nhất cho đơn trên 50kg',
+  'Lấy thử từ 20kg',
+  'Giá sỉ tốt nhất cho đơn từ 50kg',
   'Hỗ trợ giao hàng tận nơi tại TP.HCM',
   'Mở cửa 7:00 đến 18:00 mỗi ngày',
 ];
@@ -63,6 +64,7 @@ export default function Footer() {
             <a className="btn" href={FACEBOOK_LINK} target="_blank" rel="noopener noreferrer">
               Facebook
             </a>
+            <Link className="btn" href="/kien-thuc">Kiến thức chọn đậu</Link>
           </div>
         </div>
 
