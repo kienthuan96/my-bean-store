@@ -42,7 +42,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 'dau-xanh-hat',
         name: 'Đậu Xanh Hạt (Nguyên Hạt)',
-        priceRange: '40.000đ - 45.000đ / kg',
+        priceRange: '40.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Hạt mẩy, đều, phơi khô tự nhiên. Thích hợp ủ giá đỗ, nấu xôi.',
         fullDesc: 'Đậu xanh nguyên hạt mẩy tròn, bóng khỏe. Chuyên dùng cho xưởng giá đỗ sạch hoặc nấu chè nguyên hạt.',
@@ -83,7 +83,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 'dau-den',
         name: 'Đậu Đen Xanh Lòng',
-        priceRange: '65.000đ / kg',
+        priceRange: '60.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Đậu đen xanh lòng chuẩn, vỏ mỏng, ruột xanh béo thơm.',
         fullDesc: 'Đậu đen xanh lòng hạt nhỏ vừa, vỏ đen bóng, cắn ra ruột màu xanh nhạt đặc trưng. Dùng nhiều trong Đông y, nấu chè giải nhiệt hoặc làm trà đậu đen rang.',
@@ -138,7 +138,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 'dau-trang-lagu',
         name: 'Đậu Trắng Nấu Lagu',
-        priceRange: '50.000đ / kg',
+        priceRange: '60.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Đậu trắng hạt to, hầm mau mềm dẻo, không bị nát.',
         fullDesc: 'Đậu trắng hạt to chọn lọc chuyên dụng nấu lagu, bò kho, rô-ti. Khi hầm lâu hạt thấm vị, bùi béo dẻo ngọt mà không bị vỡ nát.',

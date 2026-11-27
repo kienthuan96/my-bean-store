@@ -149,7 +149,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
             </div>
             <div className="facts__row">
               <dt>Điều kiện giao</dt>
-              <dd>Hỗ trợ giao hàng tận nơi tại TP.HCM</dd>
+              <dd>Phí ship báo theo địa chỉ</dd>
             </div>
             <div className="facts__row">
               <dt>Phạm vi</dt>

@@ -104,7 +104,7 @@ export default function HomePage() {
             </div>
             <div className="terms__cell terms__cell--b">
               <p className="terms__fig">50kg</p>
-              <p className="terms__label">Giá sỉ tốt nhất cho đơn trên 50kg</p>
+              <p className="terms__label">Giá sỉ tốt nhất cho đơn từ 50kg</p>
             </div>
             <div className="terms__cell terms__cell--c">
               <p className="terms__fig">COD</p>
@@ -112,7 +112,7 @@ export default function HomePage() {
             </div>
             <div className="terms__cell terms__cell--d">
               <p className="terms__fig terms__fig--s">Kiểm tra hàng trước khi thanh toán</p>
-              <p className="terms__label">Hỗ trợ giao hàng tận nơi tại TP.HCM</p>
+              <p className="terms__label">Phí ship báo theo địa chỉ</p>
             </div>
           </div>
         </div>

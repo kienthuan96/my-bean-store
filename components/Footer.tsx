@@ -3,11 +3,11 @@ import { ADDRESS_FULL, EMAIL, FACEBOOK_LINK, PHONE_NUMBER } from '../src/app/dat
 import { ZaloButton } from './ContactButtons';
 
 const FEATURED_PRODUCTS = [
-  'Đậu Xanh Hạt Mẩy',
-  'Đậu Đen Xanh Lòng',
-  'Đậu Đỏ Hạt Nhỏ',
-  'Gạo Sạch Mộc',
-  'Hạt Ngũ Cốc Dinh Dưỡng',
+  { id: 'dau-xanh-troc-vo', name: 'Đậu Xanh Tróc Vỏ' },
+  { id: 'dau-den', name: 'Đậu Đen Xanh Lòng' },
+  { id: 'dau-do', name: 'Đậu Đỏ Hạt Nhỏ' },
+  { id: 'me-den', name: 'Mè Đen' },
+  { id: 'duong-phen-quang-ngai', name: 'Đường Phèn Quảng Ngãi' },
 ];
 
 const PURCHASE_POLICIES = [
@@ -16,7 +16,7 @@ const PURCHASE_POLICIES = [
   'Kiểm tra hàng trước khi thanh toán',
   'Lấy thử từ 20kg',
   'Giá sỉ tốt nhất cho đơn từ 50kg',
-  'Hỗ trợ giao hàng tận nơi tại TP.HCM',
+  'Phí ship báo theo địa chỉ',
   'Mở cửa 7:00 đến 18:00 mỗi ngày',
 ];
 
@@ -41,8 +41,10 @@ export default function Footer() {
           <div className="footer__cell footer__cell--featured">
             <h3>Sản phẩm nổi bật</h3>
             <ul className="footer__list">
-              {FEATURED_PRODUCTS.map((name) => (
-                <li key={name}>{name}</li>
+              {FEATURED_PRODUCTS.map((p) => (
+                <li key={p.id}>
+                  <Link href={`/products/${p.id}`}>{p.name}</Link>
+                </li>
               ))}
             </ul>
           </div>
