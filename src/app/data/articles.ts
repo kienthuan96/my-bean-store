@@ -295,7 +295,7 @@ export const ARTICLES: Article[] = [
     description:
       "Đậu trắng nấu lagu nên chọn loại nào, ngâm bao lâu, hầm thế nào để hạt mềm bùi mà không nát. Đậu trắng Đà Lạt sỉ cho quán ăn tại Chợ Lớn, TP.HCM.",
     published: '2026-11-27',
-    image: "/products/dau-trang-lagu.jpg",
+    image: "/products/dau-trang-lagu-ngang.jpg",
     intro: [
       "Nồi lagu ngon cần hạt đậu trắng mềm, bùi, còn nguyên hình. Đậu chọn không đúng loại thì hầm lâu vẫn cứng, hoặc nát hết trong nồi.",
       "Bài này chỉ cách chọn đậu trắng nấu lagu và cách nấu cho hạt mềm đều.",
