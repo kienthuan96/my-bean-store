@@ -651,9 +651,9 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "duong-phen-quang-ngai-phan-biet-that-gia",
-    title: "Đường phèn Quảng Ngãi: làm từ gì, phân biệt thật giả và mua sỉ ở đâu tại TP.HCM",
+    title: "Đường phèn Quảng Ngãi: phân biệt thật giả và giá sỉ TP.HCM",
     description:
-      "Đường phèn Quảng Ngãi làm từ gì, cách phân biệt đường phèn thật với đường kém chất lượng, có tốt không và giá sỉ bao nhiêu một ký. Đường phèn sỉ tại Chợ Lớn, TP.HCM.",
+      "Cách phân biệt đường phèn Quảng Ngãi thật giả, đường phèn làm từ gì, có tốt không và giá sỉ bao nhiêu một ký. Bán sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-12-01',
     image: "/products/duong-phen-quang-ngai.jpg",
     intro: [
@@ -728,9 +728,9 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "mua-dau-xanh-troc-vo-gia-si-tphcm",
-    title: "Mua đậu xanh tróc vỏ giá sỉ ở TP.HCM: bao nhiêu một ký, lấy bao nhiêu thì có giá tốt",
+    title: "Mua đậu xanh tróc vỏ giá sỉ TP.HCM: bao nhiêu một ký?",
     description:
-      "Giá đậu xanh tróc vỏ sỉ bao nhiêu một ký, loại 1 và loại 2 dùng cho món gì, lấy bao nhiêu ký thì có giá sỉ, phí ship tính thế nào. Đậu xanh sỉ tại Chợ Lớn, TP.HCM.",
+      "Đậu xanh tróc vỏ giá sỉ bao nhiêu một ký, loại 1 và loại 2 dùng món gì, lấy bao nhiêu thì có giá tốt, phí ship tính sao. Bán sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-12-01',
     image: "/products/dau-xanh-troc-vo-ngang.jpg",
     intro: [
