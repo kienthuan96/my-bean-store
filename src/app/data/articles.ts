@@ -173,6 +173,10 @@ export const ARTICLES: Article[] = [
         answer: 'Thường do sữa nấu chưa đủ lâu, hoặc đậu bị ẩm và cũ. Bạn nấu thêm sau khi sôi và đổi lô đậu khô hơn.',
       },
       {
+        question: 'Đậu nành làm sữa hạt ngâm bao lâu?',
+        answer: 'Ngâm từ 6 đến 8 tiếng, hoặc qua đêm nếu trời mát. Hạt nở to gần gấp đôi là được. Trời nóng mà ngâm quá lâu thì đậu dễ bị chua.',
+      },
+      {
         question: 'Bã đậu nành dùng làm gì?',
         answer: 'Bã có thể dùng làm bánh, trộn thức ăn chăn nuôi hoặc ủ phân.',
       },
@@ -644,6 +648,157 @@ export const ARTICLES: Article[] = [
     ],
     ctaLead: "Kho Nông Sản Đậu bán sỉ đậu đen xanh lòng và đường phèn Quảng Ngãi tại TP.HCM.",
     productIds: ["dau-den", "duong-phen-quang-ngai"],
+  },
+  {
+    slug: "duong-phen-quang-ngai-phan-biet-that-gia",
+    title: "Đường phèn Quảng Ngãi: làm từ gì, phân biệt thật giả và mua sỉ ở đâu tại TP.HCM",
+    description:
+      "Đường phèn Quảng Ngãi làm từ gì, cách phân biệt đường phèn thật với đường kém chất lượng, có tốt không và giá sỉ bao nhiêu một ký. Đường phèn sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-12-01',
+    image: "/products/duong-phen-quang-ngai.jpg",
+    intro: [
+      "Quán chè, quán tàu hũ và người chưng yến hay chọn đường phèn Quảng Ngãi vì nước đường ngọt thanh, không gắt.",
+      "Ngoài chợ có nhiều loại cùng gọi là đường phèn. Bài này nói đường phèn Quảng Ngãi làm thế nào, cách nhận biết khi mua và nên chọn loại nào cho quán.",
+    ],
+    sections: [
+      {
+        heading: "Đường phèn Quảng Ngãi làm từ gì",
+        paragraphs: [
+          "Đường phèn làm từ đường mía. Thợ nấu đường với nước, lọc sạch, rồi đổ vào thùng có căng sẵn nhiều sợi chỉ.",
+          "Nước đường để yên khoảng một tuần. Đường bám vào sợi chỉ và kết tinh thành khối. Thợ tách phần mật còn lại, đập khối đường thành cục rồi phơi khô.",
+          "Vì kết tinh chậm nên cục đường to nhỏ không đều, màu vàng nhạt đến vàng hổ phách. Nhiều cục còn sợi chỉ bên trong.",
+        ],
+      },
+      {
+        heading: "Cách phân biệt đường phèn thật và đường kém chất lượng",
+        paragraphs: [
+          "Nhìn màu: đường phèn làm thủ công có màu vàng nhạt tự nhiên. Đường trắng tinh, cục đều như đúc thường là đường kết tinh nhanh từ đường cát.",
+          "Nhìn cục đường: hàng thủ công có cạnh không đều, đập ra thấy các lớp tinh thể xếp chồng lên nhau. Nhiều cục còn dính sợi chỉ.",
+          "Ngửi và nếm: đường tốt có mùi mía nhẹ, ngọt thanh, ngậm không gắt cổ. Bạn tránh đường có mùi hắc hoặc vị chua lạ.",
+          "Hòa thử vào nước ấm: nước đường trong, không đục, không có cặn lạ.",
+          "Giá rẻ hơn hẳn mặt bằng chung là dấu hiệu nên cẩn thận. Từng có cơ sở bị phát hiện nấu đường cát với vôi và chất tẩy rồi bán như đường phèn.",
+        ],
+      },
+      {
+        heading: "Đường phèn cục và đường phèn hạt nhỏ",
+        paragraphs: [
+          "Đường phèn hạt nhỏ là đường phèn cục đem đập hoặc nghiền nhỏ cho dễ dùng. Chất đường như nhau.",
+          "Quán nấu nồi lớn thường lấy đường cục vì ít vụn, cất lâu ít bị chảy. Cửa hàng đang bán đường phèn Quảng Ngãi dạng cục.",
+        ],
+      },
+      {
+        heading: "Đường phèn có tốt không",
+        paragraphs: [
+          "Đường phèn vẫn là đường. Thành phần không khác đường cát trắng là mấy, nên người cần kiêng đường vẫn phải dùng ít.",
+          "Cái được của đường phèn là vị ngọt dịu và thơm, nấu nước đường trong. Vì vậy quán tàu hũ, chè hạt sen, sâm bổ lượng và người chưng yến hay dùng.",
+        ],
+      },
+      {
+        heading: "Giá sỉ và cách mua",
+        paragraphs: [
+          "Đường phèn Quảng Ngãi tại cửa hàng đang có giá ưu đãi 38.000đ/kg cho đơn từ 10kg (cập nhật ngày 1/12/2026). Giá có thể đổi theo vụ, bạn xem giá mới nhất ở trang sản phẩm hoặc nhắn Zalo.",
+          "Đường đóng bao từ 10kg. Bạn muốn xem đường trước khi lấy thì ghé cửa hàng ở Chợ Lớn.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Đường phèn Quảng Ngãi có tốt không?",
+        answer: "Đường phèn ngọt thanh và thơm hơn đường cát nên nấu chè, tàu hũ ngon nước. Nhưng nó vẫn là đường, người cần kiêng đường vẫn nên dùng ít.",
+      },
+      {
+        question: "Đường phèn Quảng Ngãi làm từ gì?",
+        answer: "Làm từ đường mía, nấu tan rồi để kết tinh chậm quanh sợi chỉ khoảng một tuần.",
+      },
+      {
+        question: "Làm sao phân biệt đường phèn thật và giả?",
+        answer: "Đường thật màu vàng nhạt tự nhiên, cục không đều, có mùi mía nhẹ, hòa nước thì trong. Đường trắng tinh, cục đều như đúc hoặc có mùi hắc thì nên tránh.",
+      },
+      {
+        question: "Đường phèn Quảng Ngãi bao nhiêu một ký?",
+        answer: "Tại cửa hàng đang là 38.000đ/kg cho đơn từ 10kg (cập nhật 1/12/2026). Giá đổi theo vụ, bạn nhắn Zalo 0933650317 để có giá mới nhất.",
+      },
+      {
+        question: "Mua đường phèn Quảng Ngãi sỉ ở đâu tại TP.HCM?",
+        answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đường phèn Quảng Ngãi dạng cục cho quán chè, quán tàu hũ tại TP.HCM.",
+    productIds: ["duong-phen-quang-ngai"],
+  },
+  {
+    slug: "mua-dau-xanh-troc-vo-gia-si-tphcm",
+    title: "Mua đậu xanh tróc vỏ giá sỉ ở TP.HCM: bao nhiêu một ký, lấy bao nhiêu thì có giá tốt",
+    description:
+      "Giá đậu xanh tróc vỏ sỉ bao nhiêu một ký, loại 1 và loại 2 dùng cho món gì, lấy bao nhiêu ký thì có giá sỉ, phí ship tính thế nào. Đậu xanh sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-12-01',
+    image: "/products/dau-xanh-troc-vo-ngang.jpg",
+    intro: [
+      "Quán chè, tiệm bánh và cơ sở gói bánh hỏi cửa hàng nhiều nhất ba điều: đậu xanh tróc vỏ giá bao nhiêu một ký, lấy bao nhiêu thì có giá sỉ, và phí ship tính sao.",
+      "Bài này trả lời đủ ba câu đó, kèm cách chọn loại đậu cho đúng món để khỏi tốn tiền.",
+    ],
+    sections: [
+      {
+        heading: "Đậu xanh tróc vỏ bao nhiêu một ký",
+        paragraphs: [
+          "Cửa hàng đang có hai loại đậu xanh tróc vỏ: loại 1 (bao vàng) 45.000đ/kg và loại 2 (bao trắng) 42.000đ/kg. Giá cập nhật ngày 1/12/2026.",
+          "Giá đậu đổi theo vụ. Gần Tết nhu cầu gói bánh tăng nên giá có thể đổi. Bạn xem giá mới nhất ở trang sản phẩm hoặc nhắn Zalo 0933650317.",
+        ],
+      },
+      {
+        heading: "Loại 1 hay loại 2, món nào dùng loại nào",
+        paragraphs: [
+          "Nấu chè đậu xanh, chè bưởi, chè trôi nước thì loại 2 đã đủ ngon, lại đỡ tiền hơn.",
+          "Làm nhân bánh trung thu, bánh pía hay bánh chưng bán Tết, cần nhân mịn và màu đẹp thì nhiều tiệm chọn loại 1.",
+        ],
+      },
+      {
+        heading: "Lấy bao nhiêu thì có giá sỉ",
+        paragraphs: [
+          "Giá sỉ tốt nhất áp dụng cho đơn từ 50kg. Khách mới muốn lấy thử thì cửa hàng nhận từ 20kg.",
+          "Đậu đóng bao từ 10kg. Quán lấy đều hằng tháng thì báo trước lượng cần, cửa hàng giữ hàng cùng lô để mẻ nào nấu cũng giống mẻ nào.",
+        ],
+      },
+      {
+        heading: "Phí ship tính thế nào",
+        paragraphs: [
+          "Phí ship báo theo địa chỉ. Cửa hàng gọi xe giao theo khoảng cách và báo đúng số tiền bên giao hàng tính, không cộng thêm.",
+          "Muốn đỡ tiền ship thì gom nhiều món vào một đơn, ví dụ đậu xanh với đậu đỏ hay đường phèn. Một chuyến chở nhiều ký thì tiền ship chia ra mỗi ký sẽ nhẹ hơn.",
+          "Ở gần Chợ Lớn thì bạn ghé 58 Trần Chánh Chiếu lấy hàng, khỏi tốn tiền ship.",
+        ],
+      },
+      {
+        heading: "Kiểm tra đậu khi nhận hàng",
+        paragraphs: [
+          "Đậu tốt có màu vàng tươi, hạt khô, không có mùi ẩm hay mọt. Bạn bốc một nắm xem có lẫn sạn, hạt đen không.",
+          "Lần đầu lấy hàng, bạn nấu thử một nồi nhỏ. Đậu mới nấu mau bở và thơm.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Đậu xanh tróc vỏ bao nhiêu tiền một ký?",
+        answer: "Tại cửa hàng: loại 1 là 45.000đ/kg, loại 2 là 42.000đ/kg (cập nhật 1/12/2026).",
+      },
+      {
+        question: "Mua đậu xanh giá sỉ ở đâu tại TP.HCM?",
+        answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Bạn gọi hoặc nhắn Zalo 0933650317.",
+      },
+      {
+        question: "Lấy bao nhiêu ký thì được giá sỉ?",
+        answer: "Giá sỉ tốt nhất cho đơn từ 50kg. Khách lấy thử thì cửa hàng nhận từ 20kg.",
+      },
+      {
+        question: "Mua đậu xanh có được miễn phí ship không?",
+        answer: "Không. Phí ship báo theo địa chỉ, đúng số tiền bên giao hàng tính. Gom nhiều món một đơn hoặc ghé cửa hàng lấy sẽ đỡ tiền ship.",
+      },
+      {
+        question: "Nấu chè nên dùng đậu xanh tróc vỏ loại nào?",
+        answer: "Nấu chè thì loại 2 đã đủ ngon. Làm nhân bánh cần nhân mịn, màu đẹp thì nên lấy loại 1.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đậu xanh tróc vỏ loại 1 và loại 2 cho quán chè, tiệm bánh tại TP.HCM.",
+    productIds: ["dau-xanh-troc-vo", "duong-phen-quang-ngai"],
   },
 ];
 
