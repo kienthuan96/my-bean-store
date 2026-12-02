@@ -18,7 +18,7 @@ export const PRODUCTS: Product[] = [
         origin: 'Việt Nam',
         shortDesc: 'Đậu xanh đãi sạch vỏ, hạt vàng ươm, bùi thơm.',
         fullDesc: 'Đậu xanh đãi sạch vỏ chọn lọc, hạt vàng tươi, không lẫn tạp chất. Thích hợp làm nhân bánh, nấu chè, làm đậu xanh đánh.',
-        specs: ['Đãi sạch vỏ, vàng tươi', 'Loại 1 (bao vàng): 45.000đ/kg; loại 2 (bao trắng): 42.000đ/kg', 'Đóng gói: Từ bao 10kg trở lên'],
+        specs: ['Đãi sạch vỏ, vàng tươi', 'Loại 1: 45.000đ/kg; loại 2: 42.000đ/kg', 'Đóng gói: Từ bao 10kg trở lên'],
         uses: ['Làm nhân bánh trung thu, bánh chưng', 'Nấu chè đậu xanh đánh', 'Làm bánh xèo, chè trôi nước'],
         images: [
             '/products/dau-xanh-troc-vo.jpg',

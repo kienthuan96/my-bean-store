@@ -741,7 +741,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "Đậu xanh tróc vỏ bao nhiêu một ký",
         paragraphs: [
-          "Cửa hàng đang có hai loại đậu xanh tróc vỏ: loại 1 (bao vàng) 45.000đ/kg và loại 2 (bao trắng) 42.000đ/kg. Giá cập nhật ngày 1/12/2026.",
+          "Cửa hàng đang có hai loại đậu xanh tróc vỏ: loại 1 giá 45.000đ/kg và loại 2 giá 42.000đ/kg. Giá cập nhật ngày 1/12/2026.",
           "Giá đậu đổi theo vụ. Gần Tết nhu cầu gói bánh tăng nên giá có thể đổi. Bạn xem giá mới nhất ở trang sản phẩm hoặc nhắn Zalo 0933650317.",
         ],
       },
@@ -799,6 +799,231 @@ export const ARTICLES: Article[] = [
     ],
     ctaLead: "Kho Nông Sản Đậu bán sỉ đậu xanh tróc vỏ loại 1 và loại 2 cho quán chè, tiệm bánh tại TP.HCM.",
     productIds: ["dau-xanh-troc-vo", "duong-phen-quang-ngai"],
+  },
+  {
+    slug: "duong-phoi-la-gi-khac-duong-phen",
+    title: "Đường phổi là gì? Khác đường phèn thế nào, dùng nấu món gì",
+    description:
+      "Đường phổi là gì, làm từ gì, khác đường phèn ở đâu và nên dùng loại nào cho chè, tàu hũ, pha trà. Đường phổi vàng bán sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-12-02',
+    image: "/products/duong-phen-quang-ngai-1.jpg",
+    intro: [
+      "Khách hỏi cửa hàng đường phèn thì hay hỏi luôn đường phổi. Hai loại cùng là đặc sản Quảng Ngãi, cùng làm từ mía, nhưng dùng vào món khác nhau.",
+      "Bài này nói đường phổi là gì, khác đường phèn ở đâu, và quán nên chọn loại nào.",
+    ],
+    sections: [
+      {
+        heading: "Đường phổi là gì",
+        paragraphs: [
+          "Đường phổi là đường đặc sản Quảng Ngãi, nấu từ mật mía. Miếng đường xốp, nhẹ, giòn, màu trắng ngà đến vàng.",
+          "Ngày xưa đường đổ ra thành miếng lớn có hình giống lá phổi nên người ta gọi là đường phổi. Bây giờ đường thường được cắt thành viên vuông cho dễ dùng.",
+        ],
+      },
+      {
+        heading: "Đường phổi làm từ gì, làm thế nào",
+        paragraphs: [
+          "Thợ nấu mật mía ở lửa lớn, dùng trứng gà, nước vôi và chút dầu phộng để lọc cặn trong nước đường.",
+          "Nước đường sau đó được đánh cho nở phồng rồi để khô. Vì vậy bên trong miếng đường có nhiều lỗ nhỏ, cầm lên thấy nhẹ tay.",
+        ],
+      },
+      {
+        heading: "Đường phổi khác đường phèn ở đâu",
+        paragraphs: [
+          "Cách làm: đường phèn để kết tinh chậm quanh sợi chỉ khoảng một tuần. Đường phổi được đánh cho xốp rồi đổ khuôn, không chờ kết tinh.",
+          "Hình dạng: đường phèn là cục cứng, trong như đá. Đường phổi đục, xốp, bẻ ra dễ vụn.",
+          "Độ tan: đường phổi tan rất nhanh trong nước nóng. Đường phèn tan chậm hơn.",
+          "Mùi vị: cả hai đều ngọt thanh, không gắt như đường cát. Đường phổi thường có mùi mật mía rõ hơn.",
+        ],
+      },
+      {
+        heading: "Nên dùng đường phổi hay đường phèn",
+        paragraphs: [
+          "Pha trà, ăn kèm trà, pha nước gừng hay món cần đường tan nhanh thì dùng đường phổi.",
+          "Nấu nồi nước đường tàu hũ, chè hạt sen, chưng yến thì đường phèn được dùng nhiều hơn vì nước đường trong. Đường phổi cũng nấu được, nước đường sẽ vàng hơn.",
+          "Nhiều quán chè lấy cả hai loại: đường phèn để nấu nước đường, đường phổi để pha nước uống.",
+        ],
+      },
+      {
+        heading: "Bảo quản và mua sỉ",
+        paragraphs: [
+          "Đường phổi xốp nên dễ hút ẩm. Bạn để trong bao kín, chỗ khô ráo. Gặp ẩm đường sẽ mềm và chảy nước.",
+          "Cửa hàng đang bán đường phổi vàng dạng viên vuông và đường phèn Quảng Ngãi dạng cục. Giá đổi theo đợt hàng, bạn nhắn Zalo 0933650317 để có giá mới nhất.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Đường phổi là gì?",
+        answer: "Là đường đặc sản Quảng Ngãi nấu từ mật mía, đánh cho xốp, màu trắng ngà đến vàng. Tên gọi đến từ hình dáng miếng đường giống lá phổi.",
+      },
+      {
+        question: "Đường phổi làm từ gì?",
+        answer: "Làm từ mật mía, lọc cặn bằng trứng gà, nước vôi và dầu phộng, rồi đánh cho nở phồng và để khô.",
+      },
+      {
+        question: "Đường phổi và đường phèn loại nào tốt hơn?",
+        answer: "Không loại nào tốt hơn hẳn, cả hai đều là đường làm từ mía. Cần tan nhanh, pha trà thì chọn đường phổi. Nấu nước đường trong thì chọn đường phèn.",
+      },
+      {
+        question: "Đường phổi để được bao lâu?",
+        answer: "Để trong bao kín, chỗ khô thì để được lâu. Đường phổi xốp nên gặp ẩm sẽ mềm và chảy nước.",
+      },
+      {
+        question: "Mua đường phổi sỉ ở đâu tại TP.HCM?",
+        answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đường phổi vàng và đường phèn Quảng Ngãi cho quán chè, quán tàu hũ tại TP.HCM.",
+    productIds: ["duong-phen-quang-ngai"],
+  },
+  {
+    slug: "dau-phong-rang-dau-phong-nau-mua-si",
+    title: "Đậu phộng rang và đậu phộng nấu: khác gì, mua sỉ ở TP.HCM",
+    description:
+      "Đậu phộng để rang và đậu phộng để nấu khác nhau thế nào, quán nên lấy loại nào, giá sỉ bao nhiêu một ký, nấu bao lâu thì chín. Bán sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-12-02',
+    image: "/products/dau-phong-rang-1.jpeg",
+    intro: [
+      "Ở cửa hàng có hai loại đậu phộng sống: một loại để rang và một loại để nấu. Khách mới hay hỏi hai loại này khác gì, sao giá lại chênh nhau.",
+      "Bài này giải thích để quán lấy đúng loại cho món của mình.",
+    ],
+    sections: [
+      {
+        heading: "Đậu phộng rang và đậu phộng nấu khác gì",
+        paragraphs: [
+          "Đậu phộng rang là loại hạt to, tròn đều, ruột chắc. Hạt chắc nên rang lên giòn, không bị teo, hợp làm đậu phộng rang muối, rang tỏi ớt, muối mè, kẹo đậu phộng.",
+          "Đậu phộng nấu là loại hạt béo, mau mềm khi nấu. Loại này hợp nấu xôi, nấu chè, hầm giò heo, nấu cà ri.",
+          "Cả hai loại cửa hàng bán đều là đậu sống, còn vỏ lụa. Quán tự rang hoặc tự nấu theo món.",
+        ],
+      },
+      {
+        heading: "Quán nào nên lấy loại nào",
+        paragraphs: [
+          "Quán ăn làm đậu phộng rang ăn kèm, xưởng làm đậu rang tỏi ớt, cơ sở làm kẹo nên lấy đậu phộng rang.",
+          "Quán xôi, quán chè, quán bán giò heo hầm, cơ sở nấu sữa hạt nên lấy đậu phộng nấu.",
+        ],
+      },
+      {
+        heading: "Giá sỉ đậu phộng bao nhiêu một ký",
+        paragraphs: [
+          "Giá hiện tại ở cửa hàng: đậu phộng rang 50.000đ/kg, đậu phộng nấu 60.000 đến 65.000đ/kg. Giá đổi theo vụ, bạn xem giá mới nhất ở trang sản phẩm hoặc nhắn Zalo 0933650317.",
+          "Đậu đóng bao từ 10kg. Giá sỉ tốt nhất cho đơn từ 50kg.",
+        ],
+      },
+      {
+        heading: "Đậu phộng nấu bao lâu thì chín",
+        paragraphs: [
+          "Bạn ngâm đậu sống khoảng 3 đến 4 tiếng cho hạt mau mềm. Sau đó luộc hoặc nấu khoảng 30 đến 45 phút, tùy độ mềm bạn muốn.",
+          "Nấu xôi thì ngâm đậu cùng lúc với nếp, rồi đồ chung đến khi nếp dẻo và đậu bùi.",
+        ],
+      },
+      {
+        heading: "Chọn và bảo quản đậu phộng",
+        paragraphs: [
+          "Đậu tốt có vỏ lụa đều màu, hạt khô, không mùi ẩm, không hôi dầu.",
+          "Hạt có đốm mốc xanh hay mốc vàng thì bỏ đi. Đậu mốc có thể chứa độc tố aflatoxin, nấu chín cũng không hết.",
+          "Để đậu trong bao kín, chỗ khô mát, tránh nắng. Trời nồm thì kiểm tra bao thường xuyên.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Đậu phộng rang và đậu phộng nấu khác gì?",
+        answer: "Đậu phộng rang hạt to, chắc, rang lên giòn. Đậu phộng nấu hạt béo, mau mềm, hợp nấu xôi, chè, hầm.",
+      },
+      {
+        question: "Đậu phộng nấu bao lâu thì chín?",
+        answer: "Ngâm khoảng 3 đến 4 tiếng, rồi luộc hoặc nấu khoảng 30 đến 45 phút tùy độ mềm.",
+      },
+      {
+        question: "Giá đậu phộng sỉ bao nhiêu một ký?",
+        answer: "Tại cửa hàng: đậu phộng rang 50.000đ/kg, đậu phộng nấu 60.000 đến 65.000đ/kg. Giá đổi theo vụ, bạn nhắn Zalo để có giá mới nhất.",
+      },
+      {
+        question: "Đậu phộng bị mốc có ăn được không?",
+        answer: "Không nên. Đậu mốc có thể chứa độc tố aflatoxin, nấu chín cũng không hết. Hạt mốc thì bỏ đi.",
+      },
+      {
+        question: "Mua đậu phộng sỉ ở đâu tại TP.HCM?",
+        answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Bạn gọi hoặc nhắn Zalo 0933650317.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đậu phộng rang và đậu phộng nấu cho quán ăn, quán xôi, quán chè tại TP.HCM.",
+    productIds: ["dau-phong-rang", "dau-phong-nau"],
+  },
+  {
+    slug: "dau-trang-bi-la-dau-gi-nau-mon-gi",
+    title: "Đậu trắng bi là đậu gì? Nấu chè, nấu xôi và mua sỉ ở đâu",
+    description:
+      "Đậu trắng bi (đậu mắt cua) là đậu gì, khác đậu trắng nấu lagu ra sao, nấu chè và xôi đậu trắng thế nào cho bở. Bán sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-12-02',
+    image: "/products/dau-trang-bi.jpeg",
+    intro: [
+      "Đậu trắng bi là loại đậu quán chè miền Nam dùng nhiều, nhưng nhiều người hay nhầm với đậu trắng hạt to nấu lagu.",
+      "Bài này nói đậu trắng bi là đậu gì, khác đậu trắng lagu ở đâu, và cách nấu chè, nấu xôi cho hạt bở mà không nát.",
+    ],
+    sections: [
+      {
+        heading: "Đậu trắng bi là đậu gì",
+        paragraphs: [
+          "Đậu trắng bi còn gọi là đậu mắt cua hay đậu mắt đen. Hạt nhỏ cỡ hạt đậu đen, màu trắng ngà, rốn hạt có một chấm đen như con mắt.",
+          "Hạt nhỏ, vỏ mỏng nên nấu mau chín, ăn bùi và dẻo.",
+        ],
+      },
+      {
+        heading: "Đậu trắng bi khác đậu trắng nấu lagu",
+        paragraphs: [
+          "Đậu trắng nấu lagu là đậu trắng Đà Lạt hạt to, dài, không có chấm đen. Hạt to nên hợp món hầm như lagu, súp.",
+          "Đậu trắng bi hạt nhỏ, chín nhanh hơn, hay dùng nấu chè, nấu xôi, làm mứt và nhân bánh.",
+        ],
+      },
+      {
+        heading: "Nấu chè đậu trắng bi",
+        paragraphs: [
+          "Bạn vo đậu, ngâm khoảng 4 đến 6 tiếng rồi đổ nước ngâm đi.",
+          "Nấu đậu với nước đến khi hạt bở, thường khoảng 30 đến 40 phút. Hạt mềm rồi mới cho đường, cho đường sớm hạt khó mềm.",
+          "Chè đậu trắng miền Nam thường nấu với nếp và ăn kèm nước cốt dừa.",
+        ],
+      },
+      {
+        heading: "Nấu xôi đậu trắng",
+        paragraphs: [
+          "Ngâm nếp và đậu riêng khoảng 4 đến 6 tiếng. Để ráo rồi trộn chung với chút muối.",
+          "Đồ xôi đến khi hạt nếp trong, dẻo và đậu bùi. Đậu đã ngâm đủ thì chín cùng lúc với nếp.",
+        ],
+      },
+      {
+        heading: "Chọn đậu trắng bi",
+        paragraphs: [
+          "Hạt đều, màu trắng ngà, chấm đen rõ, khô, không mọt, không mùi ẩm.",
+          "Hạt cũ thường ngả vàng, nấu lâu bở. Quán nấu số lượng lớn nên lấy cùng một lô để mẻ nào cũng chín đều.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Đậu trắng bi là đậu gì?",
+        answer: "Là đậu mắt cua, hạt nhỏ màu trắng ngà, rốn hạt có chấm đen. Hay dùng nấu chè, nấu xôi.",
+      },
+      {
+        question: "Đậu trắng bi nấu gì ngon?",
+        answer: "Chè đậu trắng nước cốt dừa, xôi đậu trắng, mứt đậu trắng ngày Tết và nhân bánh.",
+      },
+      {
+        question: "Đậu trắng bi ngâm bao lâu?",
+        answer: "Khoảng 4 đến 6 tiếng. Ngâm đủ thì nấu mau bở và chín đều.",
+      },
+      {
+        question: "Đậu trắng bi và đậu trắng nấu lagu có giống nhau không?",
+        answer: "Không. Đậu trắng lagu hạt to, dài, không chấm đen, hợp món hầm. Đậu trắng bi hạt nhỏ có chấm đen, hợp nấu chè và xôi.",
+      },
+      {
+        question: "Mua đậu trắng bi ở đâu tại TP.HCM?",
+        answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Bạn gọi hoặc nhắn Zalo 0933650317.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đậu trắng bi và đậu trắng nấu lagu cho quán chè, quán xôi tại TP.HCM.",
+    productIds: ["dau-trang-bi", "dau-trang-lagu"],
   },
 ];
 
