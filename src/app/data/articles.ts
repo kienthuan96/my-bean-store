@@ -1027,6 +1027,230 @@ export const ARTICLES: Article[] = [
     ctaLead: "Kho Nông Sản Đậu bán sỉ đậu trắng bi và đậu trắng nấu lagu cho quán chè, quán xôi tại TP.HCM.",
     productIds: ["dau-trang-bi", "dau-trang-lagu"],
   },
+  {
+    slug: "me-den-va-me-trang-khac-gi",
+    title: "Mè đen và mè trắng khác gì? Mè đen có phải vừng đen không",
+    description:
+      "Mè đen có phải vừng đen không, mè đen và mè trắng khác nhau ở đâu, loại nào tốt hơn và nên dùng loại nào cho chè, xôi, bánh. Mè sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-12-04',
+    image: "/products/me-trang.jpg",
+    intro: [
+      "Khách hỏi mua mè hay hỏi hai câu: mè đen có phải vừng đen không, và mè đen với mè trắng loại nào tốt hơn.",
+      "Bài này trả lời hai câu đó, rồi chỉ món nào nên dùng mè đen, món nào nên dùng mè trắng.",
+    ],
+    sections: [
+      {
+        heading: "Mè và vừng là một",
+        paragraphs: [
+          "Mè và vừng là cùng một loại hạt. Người miền Nam gọi là mè, người miền Bắc gọi là vừng. Mè đen chính là vừng đen, mè trắng chính là vừng trắng.",
+          "Hạt mè có nhiều màu: đen, trắng, vàng, nâu. Ở Việt Nam dùng nhiều nhất là mè đen và mè trắng.",
+        ],
+      },
+      {
+        heading: "Mè đen và mè trắng khác nhau ở đâu",
+        paragraphs: [
+          "Vỏ hạt: mè đen có lớp vỏ màu đen bao ngoài. Mè trắng có vỏ màu trắng ngà đến vàng nhạt.",
+          "Mùi vị: mè đen rang lên thơm đậm, béo, hậu hơi đắng nhẹ. Mè trắng vị nhẹ và dịu hơn, rang lên thơm bùi.",
+          "Màu món ăn: mè đen xay ra có màu đen xám, hợp với chè mè đen, sữa mè đen. Mè trắng không làm đổi màu món.",
+          "Giá: mè đen thường đắt hơn mè trắng, nhất là mè đen trồng trong nước.",
+        ],
+      },
+      {
+        heading: "Mè đen và mè trắng loại nào tốt hơn",
+        paragraphs: [
+          "Cả hai đều là hạt nhiều chất béo, đạm và khoáng chất. Nhiều tài liệu dinh dưỡng ghi mè đen có nhiều canxi, sắt và một số khoáng chất hơn mè trắng.",
+          "Mè nhiều chất béo, nên mỗi lần chỉ ăn một lượng vừa phải. Chọn loại nào nên dựa vào món bạn nấu hơn là chuyện loại nào tốt hơn.",
+        ],
+      },
+      {
+        heading: "Món nào dùng mè đen, món nào dùng mè trắng",
+        paragraphs: [
+          "Mè đen: chè mè đen, sữa mè đen, bột mè đen, xôi mè đen, muối mè đen.",
+          "Mè trắng: bánh tráng mè, bánh mè, kẹo mè xửng, muối mè đậu phộng, trộn gỏi, rắc lên bánh và món nướng.",
+          "Quán chè thường lấy cả hai: mè đen để nấu chè, mè trắng để rắc lên chè, xôi và bánh.",
+        ],
+      },
+      {
+        heading: "Chọn mè ngon",
+        paragraphs: [
+          "Mè tốt có hạt mẩy, đều, ít hạt lép, không lẫn sạn và vỏ trấu. Bốc một nắm ngửi thấy mùi mè, không có mùi hôi dầu hay mùi mốc.",
+          "Với mè đen, bạn nên thử xem có phải mè nhuộm không. Cách thử có trong bài chè mè đen của cửa hàng.",
+          "Mè để lâu dễ bị hôi dầu. Bạn cất mè trong túi kín, chỗ khô mát. Mè đã rang nên dùng hết trong vài ngày.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Mè đen có phải là vừng đen không?",
+        answer: "Phải. Mè và vừng là cùng một loại hạt, miền Nam gọi là mè, miền Bắc gọi là vừng.",
+      },
+      {
+        question: "Mè đen và mè trắng loại nào tốt hơn?",
+        answer: "Cả hai đều bổ. Mè đen thơm đậm hơn và có nhiều khoáng chất hơn một chút. Mè trắng vị nhẹ, dùng được cho nhiều món. Bạn chọn theo món định nấu.",
+      },
+      {
+        question: "Nấu chè mè đen thay bằng mè trắng được không?",
+        answer: "Được, nhưng chè sẽ có màu trắng ngà và mùi nhẹ hơn, không còn là chè mè đen quen thuộc.",
+      },
+      {
+        question: "Mua mè đen, mè trắng sỉ ở đâu tại TP.HCM?",
+        answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ mè đen Việt Nam, mè đen nhập khẩu và mè trắng tại TP.HCM. Mè thuần, không nhuộm.",
+    productIds: ["me-den", "me-trang"],
+  },
+  {
+    slug: "duong-phen-vang-hay-trang",
+    title: "Đường phèn vàng hay đường phèn trắng tốt hơn? Khác nhau thế nào",
+    description:
+      "Đường phèn vàng và đường phèn trắng khác nhau ở cách làm, màu và mùi vị. Loại nào tốt hơn, món nào nên dùng loại nào. Bán sỉ cả hai loại tại Chợ Lớn, TP.HCM.",
+    published: '2026-12-04',
+    image: "/products/duong-phen-quang-ngai.jpg",
+    intro: [
+      "Cửa hàng bán cả đường phèn vàng và đường phèn trắng, nên khách hay hỏi nên lấy loại nào.",
+      "Bài này nói hai loại khác nhau ở đâu và món nào hợp loại nào.",
+    ],
+    sections: [
+      {
+        heading: "Đường phèn vàng là gì",
+        paragraphs: [
+          "Đường phèn vàng giữ màu tự nhiên của đường mía, không tẩy trắng. Đường phèn Quảng Ngãi làm thủ công là loại này: cục to nhỏ không đều, màu vàng nhạt đến vàng hổ phách, nhiều cục còn sợi chỉ bên trong.",
+          "Đường phèn vàng có mùi mía nhẹ, ngọt thanh và hơi đậm vị hơn đường phèn trắng.",
+        ],
+      },
+      {
+        heading: "Đường phèn trắng là gì",
+        paragraphs: [
+          "Đường phèn trắng thường được kết tinh từ đường trắng tinh luyện, nên cục đường trong như pha lê, gần như không màu.",
+          "Vị ngọt thanh, gần như không có mùi riêng. Nấu lên được nước đường trong.",
+        ],
+      },
+      {
+        heading: "Phân biệt nhanh hai loại",
+        paragraphs: [
+          "Màu: đường phèn vàng có màu vàng nhạt đến vàng hổ phách. Đường phèn trắng trong, gần như không màu.",
+          "Mùi: đường phèn vàng có mùi mía nhẹ. Đường phèn trắng gần như không mùi.",
+          "Nước đường: đường phèn vàng nấu ra nước vàng nhạt. Đường phèn trắng nấu ra nước trong.",
+        ],
+      },
+      {
+        heading: "Đường phèn vàng hay trắng tốt hơn",
+        paragraphs: [
+          "Về dinh dưỡng, hai loại gần như giống nhau vì đều là đường mía. Người cần kiêng đường thì loại nào cũng phải dùng ít.",
+          "Hai loại khác nhau chủ yếu ở mùi và màu nước đường. Vì vậy chọn loại nào là tùy món.",
+        ],
+      },
+      {
+        heading: "Món nào dùng loại nào",
+        paragraphs: [
+          "Đường phèn trắng: chưng yến, nấu nước đường tàu hũ trắng, chè hạt sen, ngâm trái cây, món cần nước trong và không muốn mùi đường lấn mùi món.",
+          "Đường phèn vàng: chè đậu, nước sâm, sâm bổ lượng, nước đường gừng ăn tàu hũ, chưng lê, món muốn có chút mùi mía và màu vàng đẹp.",
+          "Nhiều quán lấy cả hai loại để dùng cho từng món.",
+        ],
+      },
+      {
+        heading: "Lưu ý khi mua",
+        paragraphs: [
+          "Đường phèn trắng tốt thì trong. Cục đường trắng đục như phấn, có mùi hắc, hoặc hòa nước thấy đục và có cặn thì không nên mua.",
+          "Đường phèn vàng tốt có mùi mía nhẹ, cạnh cục không đều, đập ra thấy các lớp tinh thể. Cách phân biệt kỹ hơn có trong bài đường phèn Quảng Ngãi của cửa hàng.",
+          "Cửa hàng bán cả hai loại. Bạn ghé cửa hàng xem đường, hoặc nhắn Zalo 0933650317 để hỏi giá hôm nay.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Đường phèn vàng hay trắng tốt hơn?",
+        answer: "Hai loại gần như giống nhau về dinh dưỡng. Đường phèn vàng có mùi mía nhẹ, đường phèn trắng nấu nước trong hơn. Bạn chọn theo món.",
+      },
+      {
+        question: "Chưng yến nên dùng đường phèn vàng hay trắng?",
+        answer: "Thường dùng đường phèn trắng để nước yến trong và giữ mùi yến. Thích vị đậm hơn thì dùng đường phèn vàng.",
+      },
+      {
+        question: "Đường phèn trắng có phải đường tẩy không?",
+        answer: "Không hẳn. Đường phèn trắng tốt kết tinh từ đường trắng tinh luyện nên trong như pha lê. Chỉ nên tránh loại trắng đục, có mùi hắc hoặc hòa nước bị đục.",
+      },
+      {
+        question: "Mua đường phèn vàng, đường phèn trắng sỉ ở đâu tại TP.HCM?",
+        answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đường phèn vàng Quảng Ngãi, đường phèn trắng và đường phổi cho quán chè, quán tàu hũ tại TP.HCM.",
+    productIds: ["duong-phen-quang-ngai"],
+  },
+  {
+    slug: "dau-do-hat-nho-hay-hat-to",
+    title: "Đậu đỏ hạt nhỏ hay hạt to nấu chè ngon hơn? Khác nhau thế nào",
+    description:
+      "Đậu đỏ hạt nhỏ và đậu đỏ hạt to khác nhau ở đâu, loại nào nấu chè ngon hơn, loại nào hợp nấu canh, hầm. Đậu đỏ hạt nhỏ bán sỉ tại Chợ Lớn, TP.HCM.",
+    published: '2026-12-04',
+    image: "/products/dau-do-hat-nho.png",
+    intro: [
+      "Ngoài chợ có hai loại cùng gọi là đậu đỏ: loại hạt nhỏ và loại hạt to. Nấu chè mà lấy nhầm loại thì hạt lâu mềm, vị cũng khác.",
+      "Bài này nói hai loại khác nhau ở đâu và vì sao quán chè hay chọn đậu đỏ hạt nhỏ.",
+    ],
+    sections: [
+      {
+        heading: "Đậu đỏ hạt nhỏ là gì",
+        paragraphs: [
+          "Đậu đỏ hạt nhỏ là loại người Nhật gọi là đậu adzuki, sách thuốc gọi là xích tiểu đậu. Hạt nhỏ, hơi tròn dài, vỏ đỏ thẫm và bóng, bên hông hạt có một vệt rốn nhỏ màu trắng.",
+          "Loại này nhanh mềm, ruột bở và bùi, hợp món ngọt: chè, nhân bánh, sữa đậu đỏ, bột đậu đỏ.",
+        ],
+      },
+      {
+        heading: "Đậu đỏ hạt to là gì",
+        paragraphs: [
+          "Đậu đỏ hạt to thường là đậu thận đỏ, còn gọi là đậu tây đỏ. Hạt to gấp mấy lần hạt nhỏ, hình quả thận, vỏ đỏ sẫm và dày.",
+          "Ở chợ, đậu đỏ hạt lớn còn được gọi bằng nhiều tên khác, như đậu đỏ huyết rồng. Tên gọi mỗi nơi một kiểu, nên khi mua bạn cứ nhìn hạt.",
+          "Đậu hạt to vỏ dày, ruột bở như bột, ít ngọt. Loại này hợp nấu canh, hầm xương, nấu súp hoặc trộn salad.",
+        ],
+      },
+      {
+        heading: "Vì sao quán chè chọn đậu đỏ hạt nhỏ",
+        paragraphs: [
+          "Nhanh mềm: hạt nhỏ ngâm 6 đến 8 tiếng thì nấu chừng một tiếng là mềm. Hạt to phải ngâm và nấu lâu hơn nhiều.",
+          "Giữ hình: nấu đúng cách thì hạt nhỏ mềm mà ít bể, chè đẹp và nước không đục.",
+          "Hợp vị ngọt: hạt nhỏ bùi, thơm, ngấm đường đều. Hạt to vỏ dày nên ăn chè thấy vỏ dai hơn.",
+          "Dễ làm nhân: hạt nhỏ đánh nhuyễn rất mịn, hợp làm nhân bánh bao, bánh pía, bánh trung thu đậu đỏ.",
+        ],
+      },
+      {
+        heading: "Lưu ý khi nấu đậu đỏ hạt to",
+        paragraphs: [
+          "Đậu thận đỏ còn sống hoặc nấu chưa tới có chất gây đau bụng, buồn nôn. Bạn ngâm kỹ, đổ nước ngâm, rồi nấu sôi mạnh ít nhất 10 phút trước khi hạ lửa hầm.",
+          "Không nấu đậu hạt to bằng cách ủ lửa nhỏ ngay từ đầu, vì nước không đủ sôi để đậu chín kỹ.",
+        ],
+      },
+      {
+        heading: "Chọn đậu đỏ hạt nhỏ ngon",
+        paragraphs: [
+          "Hạt đều cỡ, màu đỏ thẫm, vỏ bóng. Hạt xỉn màu hoặc nhăn vỏ thường là đậu cũ, nấu lâu mềm.",
+          "Lô đậu tốt ít hạt sâu, hạt vỡ và sạn. Cách nấu chè cho hạt mềm mà không nát có trong bài nấu chè đậu đỏ của cửa hàng.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Đậu đỏ hạt nhỏ hay hạt to nấu chè ngon hơn?",
+        answer: "Quán chè thường dùng hạt nhỏ vì nhanh mềm, bùi, giữ hình và ngấm đường đều. Hạt to hợp nấu canh, hầm hơn.",
+      },
+      {
+        question: "Đậu đỏ hạt to có phải đậu đỏ huyết rồng không?",
+        answer: "Ở chợ, nhiều loại đậu đỏ hạt lớn được gọi là đậu đỏ huyết rồng. Tên gọi không thống nhất, bạn nên nhìn hạt và hỏi người bán đậu đó nấu món gì.",
+      },
+      {
+        question: "Đậu đỏ hạt nhỏ ngâm bao lâu?",
+        answer: "Ngâm 6 đến 8 tiếng hoặc qua đêm, đổ nước ngâm đi rồi mới nấu.",
+      },
+      {
+        question: "Cửa hàng có bán đậu đỏ hạt to không?",
+        answer: "Hiện cửa hàng chỉ bán đậu đỏ hạt nhỏ, loại quán chè dùng nhiều nhất.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đậu đỏ hạt nhỏ cho quán chè, tiệm bánh tại TP.HCM.",
+    productIds: ["dau-do", "dau-den", "dau-trang-bi"],
+  },
 ];
 
 export function getArticle(slug: string) {
