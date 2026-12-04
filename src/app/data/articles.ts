@@ -30,9 +30,9 @@ export const ARTICLE_CTA = [
 export const ARTICLES: Article[] = [
   {
     slug: 'chon-dau-xanh-lam-gia-do',
-    title: 'Chọn đậu xanh làm giá đỗ để mầm lên đều, ít hư',
+    title: 'Cách làm giá đỗ: chọn đậu xanh hạt để mầm lên đều, ít hư',
     description:
-      'Cách chọn đậu xanh hạt làm giá đỗ: hạt mới, to đều, ít lép, cách thử nảy mầm trước khi lấy số lượng lớn. Đậu xanh sỉ tại Chợ Lớn.',
+      'Cách làm giá đỗ bắt đầu từ hạt đậu: chọn đậu xanh hạt mới, to đều, ít lép, thử nảy mầm trước khi lấy số lượng lớn và vài lưu ý khi ủ. Đậu xanh sỉ tại Chợ Lớn.',
     published: '2026-11-17',
     image: '/products/dau-xanh-hat.png',
     intro: [
@@ -530,9 +530,9 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "me-den-nau-che",
-    title: "Mè đen nấu chè: chọn mè đen Việt Nam hay mè nhập khẩu, cách nhận biết mè nhuộm",
+    title: "Chè mè đen: chọn mè đen Việt Nam hay mè nhập khẩu, cách nhận biết mè nhuộm",
     description:
-      "Quán chè nên chọn mè đen Việt Nam hay mè nhập khẩu. Cách nhận biết mè nhuộm, cách rang và nấu chè mè đen sánh mịn. Mè đen sỉ tại Chợ Lớn, TP.HCM.",
+      "Nấu chè mè đen nên chọn mè đen Việt Nam hay mè nhập khẩu. Cách nhận biết mè nhuộm, cách rang và nấu chè mè đen sánh mịn. Mè đen sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-11-28',
     image: "/products/me-den.jpeg",
     intro: [
@@ -587,9 +587,9 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "dau-den-xanh-long",
-    title: "Đậu đen xanh lòng là gì? Cách nhận biết và nấu chè, rang trà đậu đen",
+    title: "Đậu đen xanh lòng là gì? Cách nhận biết, nấu chè và rang nấu nước uống",
     description:
-      "Đậu đen xanh lòng khác đậu đen lòng trắng thế nào. Cách nhận biết hạt, nấu chè và rang trà đậu đen. Đậu đen sỉ tại Chợ Lớn, TP.HCM.",
+      "Đậu đen xanh lòng khác đậu đen lòng trắng thế nào. Cách nhận biết hạt, nấu chè, rang đậu đen xanh lòng nấu nước uống. Đậu đen sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-11-28',
     image: "/products/dau-den-xanh-long-ngang.jpg",
     intro: [
@@ -622,10 +622,12 @@ export const ARTICLES: Article[] = [
         ],
       },
       {
-        heading: "Rang trà đậu đen",
+        heading: "Rang đậu đen xanh lòng nấu nước uống",
         paragraphs: [
           "Đậu đen xanh lòng rang lên có mùi thơm rõ hơn loại lòng trắng. Vì vậy người rang trà thường chọn loại này.",
           "Bạn rửa sạch, để thật khô, rồi rang lửa nhỏ đến khi vỏ nứt nhẹ và dậy mùi thơm. Đậu rang xong để nguội rồi cho vào hũ kín.",
+          "Khi nấu nước, lấy một nắm đậu đã rang cho vào nồi nước, đun sôi rồi hạ lửa nhỏ thêm chừng 15 phút cho nước ra màu nâu đỏ. Muốn nhanh hơn thì cho đậu rang vào bình, chế nước sôi và ủ khoảng 10 phút như pha trà.",
+          "Đậu đã nấu nước một lần thì bỏ, không nên nấu lại nhiều lần vì nước nhạt mùi.",
         ],
       },
       {
@@ -728,14 +730,14 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "mua-dau-xanh-troc-vo-gia-si-tphcm",
-    title: "Mua đậu xanh tróc vỏ giá sỉ TP.HCM: bao nhiêu một ký?",
+    title: "Mua đậu xanh tróc vỏ (đậu xanh không vỏ) giá sỉ TP.HCM: bao nhiêu một ký?",
     description:
-      "Đậu xanh tróc vỏ giá sỉ bao nhiêu một ký, loại 1 và loại 2 dùng món gì, lấy bao nhiêu thì có giá tốt, phí ship tính sao. Bán sỉ tại Chợ Lớn, TP.HCM.",
+      "Đậu xanh tróc vỏ (đậu xanh không vỏ) giá sỉ bao nhiêu một ký, loại 1 và loại 2 dùng món gì, lấy bao nhiêu thì có giá tốt, phí ship tính sao. Bán sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-12-01',
     image: "/products/dau-xanh-troc-vo-ngang.jpg",
     intro: [
       "Quán chè, tiệm bánh và cơ sở gói bánh hỏi cửa hàng nhiều nhất ba điều: đậu xanh tróc vỏ giá bao nhiêu một ký, lấy bao nhiêu thì có giá sỉ, và phí ship tính sao.",
-      "Bài này trả lời đủ ba câu đó, kèm cách chọn loại đậu cho đúng món để khỏi tốn tiền.",
+      "Đậu xanh tróc vỏ là đậu xanh đã bỏ lớp vỏ xanh bên ngoài, nhiều người gọi là đậu xanh không vỏ. Bài này trả lời đủ ba câu trên, kèm cách chọn loại đậu cho đúng món để khỏi tốn tiền.",
     ],
     sections: [
       {
@@ -953,14 +955,14 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "dau-trang-bi-la-dau-gi-nau-mon-gi",
-    title: "Đậu trắng bi là đậu gì? Nấu chè, nấu xôi và mua sỉ ở đâu",
+    title: "Đậu trắng bi là đậu gì? Nấu chè đậu trắng, xôi đậu trắng và mua sỉ ở đâu",
     description:
-      "Đậu trắng bi (đậu mắt cua) là đậu gì, khác đậu trắng nấu lagu ra sao, nấu chè và xôi đậu trắng thế nào cho bở. Bán sỉ tại Chợ Lớn, TP.HCM.",
+      "Đậu trắng bi (đậu mắt cua) là đậu gì, khác đậu trắng nấu lagu ra sao, nấu chè đậu trắng và xôi đậu trắng thế nào cho bở. Bán sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-12-02',
     image: "/products/dau-trang-bi.jpeg",
     intro: [
       "Đậu trắng bi là loại đậu quán chè miền Nam dùng nhiều, nhưng nhiều người hay nhầm với đậu trắng hạt to nấu lagu.",
-      "Bài này nói đậu trắng bi là đậu gì, khác đậu trắng lagu ở đâu, và cách nấu chè, nấu xôi cho hạt bở mà không nát.",
+      "Bài này nói đậu trắng bi là đậu gì, khác đậu trắng lagu ở đâu, và cách nấu chè đậu trắng, xôi đậu trắng cho hạt bở mà không nát.",
     ],
     sections: [
       {
