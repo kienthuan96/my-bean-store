@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: article.title,
     description: article.description,
     alternates: { canonical: url },
-    robots: { index: true, follow: true },
+    robots: { index: true, follow: true, 'max-image-preview': 'large' },
     openGraph: {
       type: 'article',
       locale: 'vi_VN',
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: article.title,
       description: article.description,
       publishedTime: article.published,
-      images: [{ url: article.image, width: 800, height: 600 }],
+      images: [{ url: article.image }],
     },
   };
 }

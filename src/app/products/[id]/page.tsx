@@ -34,6 +34,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     robots: {
       index: true,
       follow: true,
+      'max-image-preview': 'large',
     },
     alternates: {
       canonical: `${SITE_URL}/products/${product.id}`,
