@@ -1074,7 +1074,7 @@ export const ARTICLES: Article[] = [
         heading: "Chọn mè ngon",
         paragraphs: [
           "Mè tốt có hạt mẩy, đều, ít hạt lép, không lẫn sạn và vỏ trấu. Bốc một nắm ngửi thấy mùi mè, không có mùi hôi dầu hay mùi mốc.",
-          "Với mè đen, bạn nên thử xem có phải mè nhuộm không. Cách thử có trong bài chè mè đen của cửa hàng.",
+          "Với mè đen, bạn nên thử xem có phải mè nhuộm không. Cách thử có trong bài [chè mè đen](/kien-thuc/me-den-nau-che) của cửa hàng.",
           "Mè để lâu dễ bị hôi dầu. Bạn cất mè trong túi kín, chỗ khô mát. Mè đã rang nên dùng hết trong vài ngày.",
         ],
       },
@@ -1153,7 +1153,7 @@ export const ARTICLES: Article[] = [
         heading: "Lưu ý khi mua",
         paragraphs: [
           "Đường phèn trắng tốt thì trong. Cục đường trắng đục như phấn, có mùi hắc, hoặc hòa nước thấy đục và có cặn thì không nên mua.",
-          "Đường phèn vàng tốt có mùi mía nhẹ, cạnh cục không đều, đập ra thấy các lớp tinh thể. Cách phân biệt kỹ hơn có trong bài đường phèn Quảng Ngãi của cửa hàng.",
+          "Đường phèn vàng tốt có mùi mía nhẹ, cạnh cục không đều, đập ra thấy các lớp tinh thể. Cách phân biệt kỹ hơn có trong bài [đường phèn Quảng Ngãi](/kien-thuc/duong-phen-quang-ngai-phan-biet-that-gia) của cửa hàng.",
           "Cửa hàng bán cả hai loại. Bạn ghé cửa hàng xem đường, hoặc nhắn Zalo 0933650317 để hỏi giá hôm nay.",
         ],
       },
@@ -1226,7 +1226,7 @@ export const ARTICLES: Article[] = [
         heading: "Chọn đậu đỏ hạt nhỏ ngon",
         paragraphs: [
           "Hạt đều cỡ, màu đỏ thẫm, vỏ bóng. Hạt xỉn màu hoặc nhăn vỏ thường là đậu cũ, nấu lâu mềm.",
-          "Lô đậu tốt ít hạt sâu, hạt vỡ và sạn. Cách nấu chè cho hạt mềm mà không nát có trong bài nấu chè đậu đỏ của cửa hàng.",
+          "Lô đậu tốt ít hạt sâu, hạt vỡ và sạn. Cách nấu chè cho hạt mềm mà không nát có trong bài [nấu chè đậu đỏ](/kien-thuc/nau-che-dau-do-mem-khong-nat) của cửa hàng.",
         ],
       },
     ],

@@ -6,6 +6,7 @@ import { ARTICLES, ARTICLE_CTA, getArticle } from '../../data/articles';
 import { PRODUCTS } from '../../data/products';
 import { BRAND_NAME, SITE_URL } from '../../data/site';
 import JsonLd from '../../../../components/JsonLd';
+import RichText from '../../lib/richText';
 import { PhoneButton, ZaloButton } from '../../../../components/ContactButtons';
 
 interface PageProps {
@@ -47,6 +48,16 @@ export default async function ArticlePage({ params }: PageProps) {
 
   const url = `${SITE_URL}/kien-thuc/${article.slug}`;
   const products = PRODUCTS.filter((p) => article.productIds.includes(p.id));
+  // Bài liên quan: ưu tiên bài chung nhiều loại hàng nhất, rồi đến bài mới hơn.
+  const related = ARTICLES.map((a, order) => ({
+    a,
+    order,
+    shared: a.productIds.filter((id) => article.productIds.includes(id)).length,
+  }))
+    .filter((x) => x.a.slug !== article.slug && x.shared > 0)
+    .sort((x, y) => y.shared - x.shared || y.order - x.order)
+    .slice(0, 4)
+    .map((x) => x.a);
 
   const articleJsonLd = {
     '@context': 'https://schema.org',
@@ -103,14 +114,14 @@ export default async function ArticlePage({ params }: PageProps) {
           </div>
 
           {article.intro.map((text, idx) => (
-            <p className="post__lead" key={idx}>{text}</p>
+            <p className="post__lead" key={idx}><RichText text={text} /></p>
           ))}
 
           {article.sections.map((section) => (
             <section key={section.heading}>
               <h2>{section.heading}</h2>
               {section.paragraphs.map((text, idx) => (
-                <p key={idx}>{text}</p>
+                <p key={idx}><RichText text={text} /></p>
               ))}
             </section>
           ))}
@@ -120,7 +131,7 @@ export default async function ArticlePage({ params }: PageProps) {
             {article.faq.map((item) => (
               <div className="post__faq" key={item.question}>
                 <h3>{item.question}</h3>
-                <p>{item.answer}</p>
+                <p><RichText text={item.answer} /></p>
               </div>
             ))}
           </section>
@@ -147,6 +158,19 @@ export default async function ArticlePage({ params }: PageProps) {
               <PhoneButton className="btn">Gọi 0933650317</PhoneButton>
             </div>
           </aside>
+
+          {related.length > 0 && (
+            <nav className="related" aria-label="Bài liên quan">
+              <h2>Bài liên quan</h2>
+              <ul className="related__list">
+                {related.map((a) => (
+                  <li key={a.slug}>
+                    <Link href={`/kien-thuc/${a.slug}`}>{a.title}</Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
 
           <p className="back">
             <Link href="/kien-thuc">Xem các bài kiến thức khác</Link>

@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
+import RichText from '../../lib/richText';
 import type { Metadata } from 'next';
 import { PRODUCTS } from '../../data/products';
 import { getArticlesForProduct } from '../../data/articles';
@@ -182,6 +183,30 @@ export default async function ProductDetailPage({ params }: PageProps) {
               </ul>
             </div>
           </div>
+
+          {((product.about?.length ?? 0) > 0 || (product.faq?.length ?? 0) > 0) && (
+            <div className="post product-more">
+              {product.about && product.about.length > 0 && (
+                <section>
+                  <h2>Về {product.name}</h2>
+                  {product.about.map((text, idx) => (
+                    <p key={idx}><RichText text={text} /></p>
+                  ))}
+                </section>
+              )}
+              {product.faq && product.faq.length > 0 && (
+                <section>
+                  <h2>Câu hỏi thường gặp</h2>
+                  {product.faq.map((item) => (
+                    <div className="post__faq" key={item.question}>
+                      <h3>{item.question}</h3>
+                      <p><RichText text={item.answer} /></p>
+                    </div>
+                  ))}
+                </section>
+              )}
+            </div>
+          )}
 
           {articles.length > 0 && (
             <div className="related">

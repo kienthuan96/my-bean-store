@@ -273,3 +273,10 @@ a:hover { text-decoration-color: var(--color-accent); }
 .related { margin-top: var(--space-xl); display: grid; gap: var(--space-sm); }
 .related h2 { font-size: var(--text-title); }
 .related__list { display: grid; gap: var(--space-xs); margin: 0; padding: 0; list-style: none; font-size: var(--text-lead); }
+
+/* Phần giới thiệu thêm và câu hỏi thường gặp trên trang sản phẩm */
+.product-more { margin-top: var(--space-xl); }
+
+/* Link nằm trong đoạn văn bài viết, trang sản phẩm và danh sách bài liên quan: màu xanh, gạch chân để khách biết bấm được */
+.post p a, .related__list a { color: var(--color-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.post p a:hover, .related__list a:hover { text-decoration-thickness: 2px; }

@@ -8,21 +8,38 @@ export interface Product {
     specs: string[];
     uses: string[];
     images: string[];
+    /** Đoạn giới thiệu thêm, hiện dưới phần quy cách. Viết [chữ](/duong-dan) để gắn link. */
+    about?: string[];
+    /** Câu hỏi thường gặp của khách về loại hàng này. */
+    faq?: { question: string; answer: string }[];
 }
 
 export const PRODUCTS: Product[] = [
     {
         id: 'dau-xanh-troc-vo',
-        name: 'Đậu Xanh Tróc Vỏ',
+        name: 'Đậu Xanh Tróc Vỏ (Không Vỏ)',
         priceRange: '42.000đ - 45.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Đậu xanh đãi sạch vỏ, hạt vàng ươm, bùi thơm.',
-        fullDesc: 'Đậu xanh đãi sạch vỏ chọn lọc, hạt vàng tươi, không lẫn tạp chất. Thích hợp làm nhân bánh, nấu chè, làm đậu xanh đánh.',
+        fullDesc: 'Đậu xanh đãi sạch vỏ chọn lọc (còn gọi là đậu xanh không vỏ), hạt vàng tươi, không lẫn tạp chất. Thích hợp làm nhân bánh, nấu chè, làm đậu xanh đánh.',
         specs: ['Đãi sạch vỏ, vàng tươi', 'Loại 1: 45.000đ/kg; loại 2: 42.000đ/kg', 'Đóng gói: Từ bao 10kg trở lên'],
         uses: ['Làm nhân bánh trung thu, bánh chưng', 'Nấu chè đậu xanh đánh', 'Làm bánh xèo, chè trôi nước'],
         images: [
             '/products/dau-xanh-troc-vo.jpg',
             '/products/dau-xanh-troc-vo-1.jpg',
+        ],
+        about: [
+            'Đậu xanh tróc vỏ là đậu xanh đã bỏ lớp vỏ xanh bên ngoài, chỉ còn phần ruột màu vàng. Nhiều người gọi là đậu xanh không vỏ.',
+            'Hạt tróc vỏ nấu nhanh mềm, đánh nhuyễn mịn và lên màu vàng đẹp. Vì vậy quán chè, tiệm bánh và cơ sở gói bánh chưng, bánh tét dùng loại này nhiều nhất.',
+            'Cửa hàng có hai loại giá khác nhau. Bạn nhắn Zalo 0933650317, nói món định nấu, cửa hàng tư vấn loại hợp.',
+            'Cách chọn hạt và nấu nhân cho mịn có trong bài [đậu xanh tróc vỏ làm nhân bánh](/kien-thuc/dau-xanh-troc-vo-lam-nhan-banh). Muốn biết khác đậu xanh cà vỏ thế nào thì xem bài [đậu xanh cà vỏ là gì](/kien-thuc/dau-xanh-ca-vo-la-gi).',
+        ],
+        faq: [
+            { question: 'Đậu xanh tróc vỏ và đậu xanh không vỏ có khác nhau không?', answer: 'Không. Đậu xanh không vỏ là cách gọi khác của đậu xanh tróc vỏ: hạt đã bỏ lớp vỏ xanh, chỉ còn ruột vàng.' },
+            { question: 'Đậu xanh tróc vỏ có cần ngâm không?', answer: 'Nên ngâm khoảng 2 đến 4 tiếng rồi mới nấu hoặc hấp, hạt sẽ chín đều và nhanh mềm.' },
+            { question: 'Đậu xanh tróc vỏ bao nhiêu một ký?', answer: 'Khoảng giá tham khảo ghi ở đầu trang này. Giá đổi theo ngày và số lượng, bạn nhắn Zalo 0933650317 để có giá hôm nay. Lấy từ 50kg giá tốt hơn. Xem thêm bài [mua đậu xanh tróc vỏ giá sỉ](/kien-thuc/mua-dau-xanh-troc-vo-gia-si-tphcm).' },
+            { question: 'Đậu xanh tróc vỏ bảo quản thế nào?', answer: 'Để trong bao kín, chỗ khô ráo, tránh nắng. Mở bao rồi thì nên dùng sớm vì đậu dễ hút ẩm và bị mọt.' },
+            { question: 'Mua đậu xanh tróc vỏ sỉ ở đâu tại TP.HCM?', answer: 'Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.' },
         ],
     },
     {
@@ -51,6 +68,17 @@ export const PRODUCTS: Product[] = [
         images: [
             '/products/dau-xanh-hat.png',
             '/products/dau-xanh-hat.jpg',
+        ],
+        about: [
+            'Đậu xanh hạt là đậu xanh còn nguyên hạt và nguyên lớp vỏ xanh. Hạt mẩy, đều, dùng ủ giá đỗ, nấu chè đậu xanh nguyên hạt, nấu xôi hoặc xay bột.',
+            'Cơ sở làm giá nên lấy hạt mới và thử cho nảy mầm một ít trước khi lấy số lượng lớn. Cách chọn và thử có trong bài [cách làm giá đỗ](/kien-thuc/chon-dau-xanh-lam-gia-do).',
+            'Món nào hợp đậu nguyên hạt và cách chọn hạt ngon có trong bài [đậu xanh nguyên hạt](/kien-thuc/dau-xanh-nguyen-hat).',
+        ],
+        faq: [
+            { question: 'Đậu xanh hạt có làm giá đỗ được không?', answer: 'Được, đây là loại dùng ủ giá đỗ. Nên chọn hạt mới, to đều, ít hạt lép.' },
+            { question: 'Đậu xanh nguyên hạt khác đậu xanh tróc vỏ thế nào?', answer: 'Đậu nguyên hạt còn vỏ xanh, nấu lâu mềm hơn, hợp ủ giá, nấu chè nguyên hạt và xôi. Đậu [tróc vỏ](/products/dau-xanh-troc-vo) đã bỏ vỏ, nhanh mềm, hợp làm nhân bánh và chè đánh.' },
+            { question: 'Đậu xanh hạt bao nhiêu một ký?', answer: 'Khoảng giá tham khảo ghi ở đầu trang này. Giá đổi theo ngày và số lượng, bạn nhắn Zalo 0933650317 để có giá hôm nay. Lấy từ 50kg giá tốt hơn.' },
+            { question: 'Mua đậu xanh hạt sỉ ở đâu tại TP.HCM?', answer: 'Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.' },
         ],
     },
     {
@@ -88,10 +116,21 @@ export const PRODUCTS: Product[] = [
         shortDesc: 'Đậu đen xanh lòng chuẩn, vỏ mỏng, ruột xanh béo thơm.',
         fullDesc: 'Đậu đen xanh lòng hạt nhỏ vừa, vỏ đen bóng, cắn ra ruột màu xanh nhạt đặc trưng. Dùng nhiều trong Đông y, nấu chè giải nhiệt hoặc làm trà đậu đen rang.',
         specs: ['100% ruột xanh lòng', 'Đóng gói: Từ bao 10kg trở lên'],
-        uses: ['Rang làm trà đậu đen giảm cân', 'Nấu chè đậu đen giải nhiệt', 'Ủ mầm làm ngũ cốc dinh dưỡng'],
+        uses: ['Rang làm trà đậu đen', 'Nấu chè đậu đen giải nhiệt', 'Ủ mầm làm ngũ cốc dinh dưỡng'],
         images: [
             '/products/dau-den-xanh-long.png',
             '/products/dau-den-xanh-long-1.png',
+        ],
+        about: [
+            'Đậu đen xanh lòng là đậu đen vỏ đen bóng, cắn ra ruột màu xanh. Loại này rang lên thơm hơn đậu đen lòng trắng, nên người rang trà và quán chè chuộng hơn.',
+            'Hạt dùng nấu chè đậu đen, nấu xôi, rang nấu nước uống hoặc xay bột. Cách nhận biết và cách dùng cho từng món có trong bài [đậu đen xanh lòng là gì](/kien-thuc/dau-den-xanh-long).',
+            'Quán chè nấu mỗi ngày nên lấy hàng cùng lô để hạt mềm đều giữa các nồi.',
+        ],
+        faq: [
+            { question: 'Đậu đen xanh lòng bao nhiêu một ký?', answer: 'Khoảng giá tham khảo ghi ở đầu trang này. Giá đổi theo ngày và số lượng, bạn nhắn Zalo 0933650317 để có giá hôm nay. Lấy từ 50kg giá tốt hơn.' },
+            { question: 'Làm sao biết đúng đậu đen xanh lòng?', answer: 'Cắn đôi hoặc cắt một hạt: ruột màu xanh là đúng. Đậu đen lòng trắng thì ruột màu trắng ngà.' },
+            { question: 'Đậu đen xanh lòng rang nấu nước uống thế nào?', answer: 'Rửa sạch, để khô, rang lửa nhỏ đến khi vỏ nứt nhẹ và thơm. Lấy một nắm đậu rang đun sôi với nước rồi hạ lửa nhỏ thêm chừng 15 phút. Chi tiết có trong bài [đậu đen xanh lòng](/kien-thuc/dau-den-xanh-long).' },
+            { question: 'Mua đậu đen xanh lòng sỉ ở đâu tại TP.HCM?', answer: 'Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.' },
         ],
     },
     {
