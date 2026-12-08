@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { PRODUCTS } from './data/products';
+import { imageAlt } from './data/imageAlts';
 import ProductCard from '../../components/ProductCard';
 import { PhoneButton, ZaloButton } from '../../components/ContactButtons';
 import { PHONE_NUMBER, SITE_URL } from './data/site';
@@ -50,7 +51,7 @@ export default function HomePage() {
               >
                 <Image
                   src={src}
-                  alt={product.name}
+                  alt={imageAlt(src, product.name)}
                   width={i === 0 ? 800 : 400}
                   height={i === 0 ? 800 : 400}
                   sizes={i === 0 ? '(min-width: 60rem) 28vw, 100vw' : '(min-width: 60rem) 14vw, 50vw'}

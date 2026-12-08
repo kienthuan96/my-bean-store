@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import RichText from '../../lib/richText';
+import { imageAlt } from '../../data/imageAlts';
 import type { Metadata } from 'next';
 import { PRODUCTS } from '../../data/products';
 import { getArticlesForProduct } from '../../data/articles';
@@ -93,7 +94,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
             <div className="frame frame--main">
               <Image
                 src={product.images[0]}
-                alt={product.name}
+                alt={imageAlt(product.images[0], product.name)}
                 width={800}
                 height={600}
                 sizes="(max-width: 960px) 100vw, 45vw"
@@ -108,7 +109,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
                   <div className="frame" key={idx}>
                     <Image
                       src={img}
-                      alt={`${product.name} ${idx + 1}`}
+                      alt={imageAlt(img, `${product.name} ${idx + 1}`)}
                       width={200}
                       height={200}
                       sizes="(max-width: 960px) 25vw, 11vw"

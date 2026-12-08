@@ -7,6 +7,7 @@ import { PRODUCTS } from '../../data/products';
 import { BRAND_NAME, SITE_URL } from '../../data/site';
 import JsonLd from '../../../../components/JsonLd';
 import RichText from '../../lib/richText';
+import { imageAlt } from '../../data/imageAlts';
 import { PhoneButton, ZaloButton } from '../../../../components/ContactButtons';
 
 interface PageProps {
@@ -104,7 +105,7 @@ export default async function ArticlePage({ params }: PageProps) {
           <div className="frame post__photo">
             <Image
               src={article.image}
-              alt={article.title}
+              alt={imageAlt(article.image, article.title)}
               width={800}
               height={600}
               sizes="(max-width: 760px) 100vw, 720px"

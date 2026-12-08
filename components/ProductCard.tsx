@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import type { Product } from '../src/app/data/products';
+import { imageAlt } from '../src/app/data/imageAlts';
 import { ZaloButton } from './ContactButtons';
 import PriceText from './PriceText';
 
@@ -10,7 +11,7 @@ export default function ProductCard({ product }: { product: Product }) {
       <Link href={`/products/${product.id}`} className="board__thumb" tabIndex={-1} aria-hidden="true">
         <Image
           src={product.images[0]}
-          alt={product.name}
+          alt={imageAlt(product.images[0], product.name)}
           width={440}
           height={330}
           sizes="(max-width: 75rem) 104px, 200px"
