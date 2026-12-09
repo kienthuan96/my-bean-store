@@ -94,6 +94,18 @@ export const PRODUCTS: Product[] = [
             '/products/dau-phong-rang.jpeg',
             '/products/dau-phong-rang-1.jpeg'
         ],
+        about: [
+            'Đậu phộng rang ở cửa hàng là đậu phộng sống hạt to, tròn đều, còn vỏ lụa hồng. Gọi là đậu phộng rang vì loại này dùng để rang: hạt chắc nên rang lên giòn, không bị teo.',
+            'Quán ăn làm đậu phộng rang ăn kèm, xưởng làm đậu rang tỏi ớt, rang muối, cơ sở làm kẹo đậu phộng và muối mè đậu phộng thường lấy loại này.',
+            'Muốn nấu xôi, nấu chè, hầm giò heo thì lấy [đậu phộng nấu](/products/dau-phong-nau), hạt béo và mau mềm hơn. Hai loại khác nhau thế nào có trong bài [đậu phộng rang và đậu phộng nấu](/kien-thuc/dau-phong-rang-dau-phong-nau-mua-si).',
+        ],
+        faq: [
+            { question: 'Đậu phộng rang ở cửa hàng đã rang sẵn chưa?', answer: 'Chưa. Đây là đậu phộng sống còn vỏ lụa, chọn loại hạt chắc để quán tự rang. Cửa hàng không bán đậu phộng rang sẵn.' },
+            { question: 'Đậu phộng rang bao nhiêu một ký?', answer: 'Khoảng giá tham khảo ghi ở đầu trang này. Giá đổi theo ngày và số lượng, bạn nhắn Zalo 0933650317 để có giá hôm nay. Lấy từ 50kg giá tốt hơn.' },
+            { question: 'Rang đậu phộng sao cho giòn mà không khét?', answer: 'Rang lửa nhỏ, đảo đều tay đến khi hạt dậy mùi thơm và vỏ lụa dễ tróc. Nên tắt bếp sớm một chút vì đậu còn chín thêm khi nguội. Để nguội hẳn rồi mới cho vào hũ kín cho giòn lâu.' },
+            { question: 'Đậu phộng bị mốc có ăn được không?', answer: 'Không nên. Đậu mốc có thể chứa độc tố aflatoxin, nấu chín cũng không hết. Hạt có đốm mốc xanh hay mốc vàng thì bỏ đi.' },
+            { question: 'Mua đậu phộng sỉ ở đâu tại TP.HCM?', answer: 'Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.' },
+        ],
     },
     {
         id: 'dau-phong-nau',
@@ -106,6 +118,17 @@ export const PRODUCTS: Product[] = [
         uses: ['Nấu xôi đậu phộng', 'Hầm giò heo, nấu cà ri', 'Nấu chè đậu phộng'],
         images: [
             '/products/dau-phong-nau.jpg',
+        ],
+        about: [
+            'Đậu phộng nấu là đậu phộng sống hạt béo, mau mềm khi nấu. Loại này hợp nấu xôi đậu phộng, chè đậu phộng, hầm giò heo, nấu cà ri và nấu sữa hạt.',
+            'Trước khi nấu nên ngâm 3 đến 4 tiếng cho hạt mau mềm, rồi nấu khoảng 30 đến 45 phút tùy độ mềm. Chi tiết có trong bài [đậu phộng rang và đậu phộng nấu](/kien-thuc/dau-phong-rang-dau-phong-nau-mua-si).',
+            'Cần đậu để rang cho giòn thì lấy [đậu phộng rang](/products/dau-phong-rang), hạt to và chắc hơn.',
+        ],
+        faq: [
+            { question: 'Đậu phộng nấu và đậu phộng rang khác gì?', answer: 'Đậu phộng nấu hạt béo, mau mềm, hợp nấu xôi, chè, hầm. Đậu phộng rang hạt to, chắc, rang lên giòn. Cả hai đều là đậu sống còn vỏ lụa.' },
+            { question: 'Đậu phộng nấu bao lâu thì chín?', answer: 'Ngâm khoảng 3 đến 4 tiếng, rồi luộc hoặc nấu khoảng 30 đến 45 phút tùy độ mềm. Nấu xôi thì ngâm đậu cùng lúc với nếp rồi đồ chung.' },
+            { question: 'Đậu phộng nấu bao nhiêu một ký?', answer: 'Khoảng giá tham khảo ghi ở đầu trang này. Giá đổi theo ngày và số lượng, bạn nhắn Zalo 0933650317 để có giá hôm nay. Lấy từ 50kg giá tốt hơn.' },
+            { question: 'Mua đậu phộng nấu sỉ ở đâu tại TP.HCM?', answer: 'Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.' },
         ],
     },
     {
@@ -149,7 +172,7 @@ export const PRODUCTS: Product[] = [
     {
         id: 'dau-nanh',
         name: 'Đậu Nành (Đậu Tương)',
-        priceRange: '22.000đ - 30.000đ / kg',
+        priceRange: '28.000đ - 30.000đ / kg',
         origin: 'Việt Nam',
         shortDesc: 'Đậu nành hạt vàng mẩy, giàu đạm. Chuyên làm sữa, đậu hũ.',
         fullDesc: 'Đậu nành chọn lọc hạt mẩy vàng, giàu hàm lượng protein. Phù hợp cho lò làm đậu hũ, cơ sở sản xuất sữa đậu nành hoặc ép dầu.',
@@ -200,6 +223,18 @@ export const PRODUCTS: Product[] = [
             '/products/me-den.jpeg',
             '/products/me-den-1.jpeg'
         ],
+        about: [
+            'Cửa hàng có hai loại mè đen: mè đen Việt Nam và mè đen nhập khẩu. Mè Việt rang lên thơm đậm và béo hơn, giá cao hơn. Mè nhập khẩu giá mềm hơn, hợp quán nấu số lượng lớn. Nhiều quán trộn hai loại để cân giữa mùi thơm và giá vốn.',
+            'Mè bán ở cửa hàng là mè thuần, không nhuộm. Cách tự thử mè nhuộm và cách nấu chè mè đen sánh mịn có trong bài [chè mè đen](/kien-thuc/me-den-nau-che).',
+            'Mè đen và vừng đen là một. So sánh mè đen với [mè trắng](/products/me-trang) có trong bài [mè đen và mè trắng khác gì](/kien-thuc/me-den-va-me-trang-khac-gi).',
+        ],
+        faq: [
+            { question: 'Mè đen bao nhiêu một ký?', answer: 'Giá mè đen Việt Nam và mè đen nhập khẩu ghi ở phần Quy cách trên trang này. Giá đổi theo vụ, bạn nhắn Zalo 0933650317 để có giá hôm nay. Lấy từ 50kg giá tốt hơn.' },
+            { question: 'Mè đen Việt Nam và mè đen nhập khẩu khác gì?', answer: 'Mè Việt rang lên thơm đậm, béo hơn và giá cao hơn. Mè nhập khẩu giá mềm hơn, hợp nấu số lượng lớn hoặc trộn với mè Việt.' },
+            { question: 'Làm sao biết mè đen bị nhuộm?', answer: 'Chà một nhúm mè giữa hai lòng bàn tay có chút nước, tay bị đen nhiều là dấu hiệu mè có thể đã nhuộm. Ngâm mè vào chén nước trong, nước chuyển đen đậm ngay thì không nên dùng.' },
+            { question: 'Mè đen có phải vừng đen không?', answer: 'Phải. Miền Nam gọi là mè, miền Bắc gọi là vừng, cùng một loại hạt.' },
+            { question: 'Mua mè đen sỉ ở đâu tại TP.HCM?', answer: 'Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.' },
+        ],
     },
     {
         id: 'me-trang',
@@ -227,6 +262,18 @@ export const PRODUCTS: Product[] = [
         images: [
             '/products/duong-phen-quang-ngai.jpg',
             '/products/duong-phen-quang-ngai-1.jpg',
+        ],
+        about: [
+            'Đường phèn Quảng Ngãi ở cửa hàng là loại đường phèn vàng làm theo cách truyền thống: kết tinh chậm quanh sợi chỉ, cục to nhỏ không đều, màu vàng hổ phách, có mùi mía nhẹ.',
+            'Ngoài đường phèn vàng, cửa hàng còn có đường phèn trắng và đường phổi. Nên dùng loại nào cho món nào có trong bài [đường phèn vàng hay trắng](/kien-thuc/duong-phen-vang-hay-trang) và bài [đường phổi là gì](/kien-thuc/duong-phoi-la-gi-khac-duong-phen).',
+            'Cách phân biệt đường phèn thật và đường kém chất lượng có trong bài [đường phèn Quảng Ngãi](/kien-thuc/duong-phen-quang-ngai-phan-biet-that-gia).',
+        ],
+        faq: [
+            { question: 'Đường phèn Quảng Ngãi bao nhiêu một ký?', answer: 'Khoảng giá tham khảo ghi ở đầu trang này. Giá đổi theo ngày và số lượng, bạn nhắn Zalo 0933650317 để có giá hôm nay. Lấy từ 50kg giá tốt hơn.' },
+            { question: 'Cửa hàng có đường phèn trắng không?', answer: 'Có. Cửa hàng bán cả đường phèn vàng, đường phèn trắng và đường phổi. Bạn nhắn Zalo 0933650317 để hỏi giá từng loại.' },
+            { question: 'Đường phèn có tốt không?', answer: 'Đường phèn ngọt thanh, nấu nước đường trong và thơm hơn đường cát. Nhưng nó vẫn là đường, người cần kiêng đường vẫn nên dùng ít.' },
+            { question: 'Đường phèn để được bao lâu?', answer: 'Để trong bao kín, chỗ khô ráo thì để được lâu. Gặp ẩm đường dễ chảy nước và dính cục.' },
+            { question: 'Mua đường phèn Quảng Ngãi sỉ ở đâu tại TP.HCM?', answer: 'Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.' },
         ],
     },
 ];
