@@ -442,7 +442,7 @@ export const ARTICLES: Article[] = [
         heading: "Sơ chế đậu gói bánh tét",
         paragraphs: [
           "Bánh tét có hai cách làm nhân đậu. Cách thứ nhất giống bánh chưng: ngâm đậu sống cho mềm, để ráo rồi gói. Đậu chín trong lúc luộc bánh.",
-          "Cách thứ hai nhiều nhà miền Nam hay làm: ngâm đậu, hấp hoặc nấu chín, tán nhuyễn với chút muối, tiêu, hành phi rồi vo thành thỏi dài. Nhân làm kiểu này mịn, cắt khoanh đẹp và gói nhanh hơn.",
+          "Cách thứ hai nhiều nhà miền Nam hay làm: ngâm đậu, hấp hoặc nấu chín, tán nhuyễn với chút muối, tiêu, hành phi rồi vo thành thỏi dài. Nhân làm kiểu này mịn, cắt khoanh đẹp và gói nhanh hơn. Các bước gói và luộc có trong bài [cách gói bánh tét nhân đậu xanh](/kien-thuc/cach-goi-banh-tet-nhan-dau-xanh).",
           "Bánh tét nhân ngọt thì trộn đậu chín với đường, có nhà thêm chút nước cốt dừa cho béo.",
         ],
       },
@@ -525,7 +525,7 @@ export const ARTICLES: Article[] = [
       {
         heading: "Những món nên nấu",
         paragraphs: [
-          "Chè đậu xanh nguyên hạt, chè đậu xanh phổ tai, chè đậu xanh nước cốt dừa là những món quán chè bán quanh năm.",
+          "Chè đậu xanh nguyên hạt, chè đậu xanh phổ tai, chè đậu xanh nước cốt dừa là những món quán chè bán quanh năm. Cách nấu có trong bài [cách nấu chè đậu xanh](/kien-thuc/cach-nau-che-dau-xanh).",
           "Cháo đậu xanh, xôi đậu xanh nguyên hạt, sữa đậu xanh cũng hợp loại hạt này.",
           "Cơ sở làm giá đỗ dùng đậu xanh nguyên hạt để ủ mầm. Hạt mới, đều hạt thì giá lên mập và ít hư.",
         ],
@@ -1292,7 +1292,7 @@ export const ARTICLES: Article[] = [
         paragraphs: [
           "Nên dùng [đậu xanh tróc vỏ](/products/dau-xanh-troc-vo), còn gọi là đậu xanh không vỏ. Hạt đã sạch vỏ nên chè vàng đẹp, đánh lên mịn.",
           "Đậu xanh cà vỏ cũng nấu được nhưng phải đãi kỹ cho sạch vỏ. Còn sót vỏ thì chè lợn cợn và có màu ngà.",
-          "Chọn hạt màu vàng tươi, khô, thơm mùi đậu. Hạt mới nấu mau bở hơn hạt để lâu.",
+          "Chọn hạt màu vàng tươi, khô, thơm mùi đậu. Hạt mới nấu mau bở hơn hạt để lâu. Các kiểu chè đậu xanh khác có trong bài [cách nấu chè đậu xanh](/kien-thuc/cach-nau-che-dau-xanh).",
         ],
       },
       {
@@ -1366,6 +1366,205 @@ export const ARTICLES: Article[] = [
     ],
     ctaLead: "Kho Nông Sản Đậu bán sỉ đậu xanh tróc vỏ, đường phèn Quảng Ngãi và mè cho quán chè tại TP.HCM.",
     productIds: ["dau-xanh-troc-vo", "duong-phen-quang-ngai", "me-trang"],
+  },
+  {
+    slug: "cach-goi-banh-tet-nhan-dau-xanh",
+    title: "Cách gói bánh tét nhân đậu xanh: chuẩn bị, gói, cột dây và luộc không bị sượng",
+    description:
+      "Cách gói bánh tét nhân đậu xanh thịt mỡ cho Tết 2027: ngâm nếp, làm nhân đậu, gói, cột dây và luộc bánh không bị sượng. 1kg nếp cần bao nhiêu đậu. Đậu xanh sỉ Chợ Lớn, TP.HCM.",
+    published: '2026-12-13',
+    image: "/products/dau-xanh-troc-vo.jpg",
+    intro: [
+      "Bánh tét là bánh Tết của miền Nam và miền Trung. Nếp bọc ngoài, giữa là nhân đậu xanh và thịt mỡ, gói lá chuối thành đòn dài rồi luộc nhiều giờ.",
+      "Bài này chỉ cách gói bánh tét nhân đậu xanh từ khâu ngâm nếp tới lúc vớt bánh, kèm mấy lỗi hay gặp khiến bánh bị sượng.",
+    ],
+    sections: [
+      {
+        heading: "Nguyên liệu cho 2 đòn bánh tét cỡ vừa",
+        paragraphs: [
+          "1kg nếp.",
+          "400 đến 500g [đậu xanh tróc vỏ](/products/dau-xanh-troc-vo).",
+          "400 đến 500g thịt ba rọi có mỡ. Thịt nạc quá thì bánh khô.",
+          "Muối, tiêu, hành tím, chút đường. Có thể thêm khoảng 200ml nước cốt dừa để xào nếp.",
+          "Lá chuối, dây lạt hoặc dây nilon để cột.",
+        ],
+      },
+      {
+        heading: "Chuẩn bị lá",
+        paragraphs: [
+          "Lá chuối rửa sạch, lau khô. Phơi cho héo hoặc trụng qua nước sôi để lá mềm, gói không bị rách.",
+          "Mỗi đòn thường lót 2 đến 3 lớp lá. Mặt lá xanh bóng để quay vào trong, chỗ tiếp xúc với nếp.",
+        ],
+      },
+      {
+        heading: "Ngâm nếp",
+        paragraphs: [
+          "Nếp vo sạch, ngâm 4 đến 6 tiếng hoặc ngâm qua đêm, rồi để thật ráo và trộn chút muối.",
+          "Nhiều nhà miền Nam xào nếp với nước cốt dừa và chút muối, đảo tới khi nước thấm hết vào nếp. Nếp xào trước thì bánh dẻo, béo và luộc mau chín hơn.",
+        ],
+      },
+      {
+        heading: "Làm nhân đậu xanh",
+        paragraphs: [
+          "Đậu xanh tróc vỏ vo sạch, ngâm khoảng 3 đến 4 tiếng.",
+          "Hấp hoặc nấu đậu cho chín, tán nhuyễn khi còn nóng, trộn với chút muối, tiêu và hành phi.",
+          "Chia đậu thành từng phần, vo thành thỏi dài gần bằng chiều dài đòn bánh. Nhân vo sẵn thì gói nhanh và cắt khoanh thấy nhân nằm giữa đẹp hơn.",
+          "Có nhà không hấp mà dùng đậu sống đã ngâm mềm, gói thẳng vào bánh. Cách nào cũng được, cách hấp chín thì nhân mịn hơn.",
+        ],
+      },
+      {
+        heading: "Ướp thịt",
+        paragraphs: [
+          "Thịt ba rọi cắt thành thỏi dài theo chiều bánh, ướp muối, tiêu, hành tím băm và chút đường khoảng 30 phút đến 1 tiếng.",
+        ],
+      },
+      {
+        heading: "Gói bánh",
+        paragraphs: [
+          "Trải lá, rải một lớp nếp dài theo lá, cách mép lá một khoảng để còn chỗ gấp.",
+          "Đặt một thỏi đậu lên nếp, xếp thịt lên giữa, phủ thêm một lớp đậu, rồi phủ nếp lên trên cho kín nhân. Nhân nên ít hơn nếp để nếp bọc được hết.",
+          "Cuộn lá thật chặt tay thành hình trụ, gấp hai đầu lá lại.",
+          "Cột dây ngang nhiều vòng cách đều nhau dọc thân bánh, thêm vài dây dọc giữ hai đầu. Bánh cột chặt thì nếp nở đều, không bị lỏng ruột.",
+        ],
+      },
+      {
+        heading: "Luộc bánh",
+        paragraphs: [
+          "Lót lá chuối dưới đáy nồi, xếp bánh vào, đổ nước ngập bánh.",
+          "Nước sôi thì hạ lửa vừa, luộc khoảng 6 đến 8 tiếng tùy cỡ đòn. Đòn to cần lâu hơn.",
+          "Trong lúc luộc phải giữ nước luôn ngập bánh. Nước cạn thì châm thêm nước sôi, đừng châm nước lạnh vì bánh dễ bị sượng.",
+          "Bánh chín thì vớt ra, rửa qua nước sạch cho trôi nhớt, treo hoặc để chỗ thoáng cho ráo.",
+        ],
+      },
+      {
+        heading: "Bánh tét nhân ngọt",
+        paragraphs: [
+          "Nhà ăn chay hay gói bánh tét nhân ngọt: đậu xanh hấp chín, tán nhuyễn rồi sên với đường, có nhà thêm nước cốt dừa. Cũng có nhà thêm chuối chín vào nhân.",
+        ],
+      },
+      {
+        heading: "Cần lấy bao nhiêu đậu",
+        paragraphs: [
+          "Mỗi đòn cỡ vừa dùng khoảng 200 đến 250g đậu xanh. Gói 100 đòn thì cần khoảng 20 đến 25kg.",
+          "Cách tính kỹ hơn cho bánh chưng và bánh tét có trong bài [đậu xanh gói bánh chưng, bánh tét](/kien-thuc/dau-xanh-goi-banh-chung).",
+          "Cơ sở gói bánh bán Tết nên đặt đậu sớm để lấy cùng một lô, bánh nào cũng chín giống nhau. Lấy từ 50kg giá tốt hơn, bạn nhắn Zalo 0933650317 để hỏi giá hôm nay.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Gói bánh tét dùng đậu xanh loại nào?",
+        answer: "Phần lớn nhà gói bánh dùng đậu xanh tróc vỏ vì hạt sạch vỏ, nhân vàng và mịn. Đậu xanh cà vỏ cũng được nhưng phải đãi lại cho sạch vỏ.",
+      },
+      {
+        question: "1kg nếp gói được mấy đòn bánh tét?",
+        answer: "Khoảng 2 đòn cỡ vừa. Đi với 1kg nếp thường cần khoảng 400 đến 500g đậu xanh.",
+      },
+      {
+        question: "Luộc bánh tét bao lâu thì chín?",
+        answer: "Khoảng 6 đến 8 tiếng tùy cỡ đòn, nước luôn phải ngập bánh.",
+      },
+      {
+        question: "Vì sao bánh tét bị sượng?",
+        answer: "Thường do nếp ngâm chưa đủ, bánh cột lỏng, luộc chưa đủ giờ hoặc để cạn nước rồi châm nước lạnh.",
+      },
+      {
+        question: "Mua đậu xanh gói bánh tét sỉ ở đâu tại TP.HCM?",
+        answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đậu xanh tróc vỏ, cà vỏ cho nhà gói bánh tét và cơ sở làm bánh Tết tại TP.HCM.",
+    productIds: ["dau-xanh-troc-vo", "dau-xanh-ca-co-vo"],
+  },
+  {
+    slug: "cach-nau-che-dau-xanh",
+    title: "Cách nấu chè đậu xanh: 3 kiểu nguyên hạt, đánh và nước cốt dừa",
+    description:
+      "Cách nấu chè đậu xanh ngon ở nhà và cho quán: chè đậu xanh nguyên hạt, chè đậu xanh đánh, chè đậu xanh nước cốt dừa. Chọn đậu, chọn đường, tỷ lệ nấu. Đậu xanh sỉ TP.HCM.",
+    published: '2026-12-13',
+    image: "/products/dau-xanh-hat.png",
+    intro: [
+      "Chè đậu xanh có nhiều kiểu, mỗi kiểu hợp một loại đậu. Chọn đúng loại đậu thì chè dễ nấu và ra đúng vị.",
+      "Bài này chỉ cách nấu 3 kiểu chè đậu xanh quen thuộc: nguyên hạt, đánh và nước cốt dừa.",
+    ],
+    sections: [
+      {
+        heading: "Chọn đậu cho từng kiểu chè",
+        paragraphs: [
+          "Chè đậu xanh nguyên hạt dùng [đậu xanh nguyên hạt](/products/dau-xanh-hat), loại còn vỏ xanh. Nấu lên hạt giữ hình, vị bùi.",
+          "Chè đậu xanh đánh dùng [đậu xanh tróc vỏ](/products/dau-xanh-troc-vo), loại đã sạch vỏ, để chè vàng và mịn.",
+          "Chè đậu xanh nước cốt dừa dùng đậu tróc vỏ hoặc [đậu xanh cà vỏ](/products/dau-xanh-ca-co-vo), tùy muốn chè vàng hay có màu ngà.",
+          "Loại nào cũng nên chọn hạt mới, khô, đều hạt. Hạt cũ nấu lâu mềm. Cách chọn đậu nguyên hạt có trong bài [đậu xanh nguyên hạt](/kien-thuc/dau-xanh-nguyen-hat).",
+        ],
+      },
+      {
+        heading: "Chè đậu xanh nguyên hạt",
+        paragraphs: [
+          "Nguyên liệu: 300g đậu xanh nguyên hạt, 150 đến 200g đường phèn hoặc đường cát, khoảng 1,5 đến 2 lít nước, vài lá dứa.",
+          "Đậu vo sạch, ngâm 2 đến 4 tiếng. Cho đậu và lá dứa vào nồi nước, nấu lửa vừa, nước sôi thì vớt bọt.",
+          "Khi hạt nở, cắn thấy mềm bùi thì cho đường vào, nấu thêm vài phút cho đường tan rồi tắt bếp.",
+          "Muốn hạt mềm mà không nát thì giữ lửa vừa và ít khuấy. Ai thích có thể thêm phổ tai hoặc rong biển.",
+        ],
+      },
+      {
+        heading: "Chè đậu xanh đánh",
+        paragraphs: [
+          "Đậu xanh tróc vỏ nấu bở, đánh nhuyễn rồi cho đường vào, khuấy lửa nhỏ tới khi chè sánh dẻo.",
+          "Cách nấu đầy đủ, tỷ lệ đường và mẹo cho chè không khê có trong bài [chè đậu xanh đánh](/kien-thuc/che-dau-xanh-danh).",
+        ],
+      },
+      {
+        heading: "Chè đậu xanh nước cốt dừa",
+        paragraphs: [
+          "Nguyên liệu: 300g đậu xanh tróc vỏ, 150 đến 200g đường, khoảng 1 đến 1,2 lít nước, 200ml nước cốt dừa, 1 muỗng canh bột năng, chút muối.",
+          "Đậu ngâm khoảng 2 tiếng, nấu tới khi hạt chín mềm nhưng còn hình. Cho đường vào, rồi hòa bột năng với chút nước, đổ từ từ vào cho chè hơi sánh.",
+          "Nước cốt dừa nấu riêng ở lửa nhỏ với chút muối và đường, hơi sánh là tắt bếp, đừng để sôi lâu vì dễ tách dầu.",
+          "Múc chè ra chén, rưới nước cốt dừa, rắc thêm mè rang hoặc đậu phộng rang.",
+        ],
+      },
+      {
+        heading: "Dùng đường gì",
+        paragraphs: [
+          "Đường cát trắng ngọt đậm, dễ mua. Đường phèn cho vị ngọt thanh, nhiều quán chè thích dùng.",
+          "Đường phèn vàng có mùi mía nhẹ, đường phèn trắng nấu nước trong hơn. Hai loại khác nhau thế nào có trong bài [đường phèn vàng hay trắng](/kien-thuc/duong-phen-vang-hay-trang).",
+        ],
+      },
+      {
+        heading: "Mẹo chung khi nấu chè đậu xanh",
+        paragraphs: [
+          "Luôn ngâm đậu trước khi nấu. Đậu ngâm chín đều và nhanh mềm hơn.",
+          "Cho đường sau khi đậu đã mềm. Cho đường sớm thì hạt khó nhừ.",
+          "Dùng nồi đáy dày, nhất là với chè đánh và chè có bột năng, để chè không khê đáy.",
+        ],
+      },
+      {
+        heading: "Nấu cho quán chè",
+        paragraphs: [
+          "Quán bán nhiều kiểu chè đậu xanh thường lấy cả đậu nguyên hạt và đậu tróc vỏ. Đậu cùng một lô nấu chín đều, mẻ nào cũng giống mẻ nào.",
+          "Lấy từ 50kg giá tốt hơn, bạn nhắn Zalo 0933650317 để hỏi giá hôm nay.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Nấu chè đậu xanh nên dùng đậu có vỏ hay không vỏ?",
+        answer: "Tùy kiểu chè. Chè nguyên hạt dùng đậu còn vỏ. Chè đánh dùng đậu không vỏ. Chè nước cốt dừa dùng đậu không vỏ hoặc cà vỏ.",
+      },
+      {
+        question: "Nấu chè đậu xanh bao lâu thì chín?",
+        answer: "Đậu nguyên hạt ngâm 2 đến 4 tiếng rồi nấu thường khoảng 30 đến 45 phút. Đậu tróc vỏ chín nhanh hơn, khoảng 20 đến 30 phút. Hạt mới chín nhanh hơn hạt cũ.",
+      },
+      {
+        question: "Vì sao đậu xanh nấu mãi không mềm?",
+        answer: "Thường do hạt để lâu, không ngâm trước, hoặc cho đường vào khi đậu chưa mềm.",
+      },
+      {
+        question: "Mua đậu xanh sỉ nấu chè ở đâu tại TP.HCM?",
+        answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ.",
+      },
+    ],
+    ctaLead: "Kho Nông Sản Đậu bán sỉ đậu xanh nguyên hạt, cà vỏ, tróc vỏ và đường phèn cho quán chè tại TP.HCM.",
+    productIds: ["dau-xanh-hat", "dau-xanh-troc-vo", "duong-phen-quang-ngai"],
   },
 ];
 
