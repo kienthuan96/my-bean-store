@@ -295,12 +295,13 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "dau-trang-nau-lagu",
-    title: "Đậu trắng nấu lagu: chọn đậu trắng Đà Lạt và nấu sao cho mềm bùi",
+    title: "Đậu nấu lagu là đậu gì? Chọn đậu trắng và nấu cho mềm bùi",
     description:
-      "Đậu trắng nấu lagu nên chọn loại nào, ngâm bao lâu, hầm thế nào để hạt mềm bùi mà không nát. Đậu trắng Đà Lạt sỉ cho quán ăn tại Chợ Lớn, TP.HCM.",
+      "Đậu nấu lagu là đậu trắng hạt to, hay gọi là đậu trắng Đà Lạt. Cách chọn hạt, ngâm bao lâu, hầm thế nào để hạt mềm bùi mà không nát. Đậu trắng sỉ Chợ Lớn, TP.HCM.",
     published: '2026-11-27',
     image: "/products/dau-trang-lagu-ngang.jpg",
     intro: [
+      "Đậu nấu lagu là đậu trắng hạt to, còn gọi là đậu trắng Đà Lạt. Hạt to, vỏ mỏng, hầm lên bở và bùi.",
       "Nồi lagu ngon cần hạt đậu trắng mềm, bùi, còn nguyên hình. Đậu chọn không đúng loại thì hầm lâu vẫn cứng, hoặc nát hết trong nồi.",
       "Bài này chỉ cách chọn đậu trắng nấu lagu và cách nấu cho hạt mềm đều.",
     ],
@@ -1053,13 +1054,14 @@ export const ARTICLES: Article[] = [
   },
   {
     slug: "me-den-va-me-trang-khac-gi",
-    title: "Mè đen và mè trắng khác gì? Mè đen có phải vừng đen không",
+    title: "Mè và vừng có khác nhau không? Mè đen, mè trắng khác gì nhau",
     description:
-      "Mè đen có phải vừng đen không, mè đen và mè trắng khác nhau ở đâu, loại nào tốt hơn và nên dùng loại nào cho chè, xôi, bánh. Mè sỉ tại Chợ Lớn, TP.HCM.",
+      "Mè và vừng là cùng một loại hạt, chỉ khác tên gọi miền Nam và miền Bắc. Mè đen và mè trắng khác nhau ở mùi vị, màu và món dùng. Loại nào tốt hơn, chọn mè ngon thế nào.",
     published: '2026-12-04',
     image: "/products/me-trang.jpg",
     intro: [
-      "Khách hỏi mua mè hay hỏi hai câu: mè đen có phải vừng đen không, và mè đen với mè trắng loại nào tốt hơn.",
+      "Mè và vừng không khác nhau. Đây là cùng một loại hạt, miền Nam gọi là mè, miền Bắc gọi là vừng.",
+      "Khách hỏi mua mè hay hỏi thêm: mè đen có phải vừng đen không, và mè đen với mè trắng loại nào tốt hơn.",
       "Bài này trả lời hai câu đó, rồi chỉ món nào nên dùng mè đen, món nào nên dùng mè trắng.",
     ],
     sections: [
@@ -1104,6 +1106,10 @@ export const ARTICLES: Article[] = [
       },
     ],
     faq: [
+      {
+        question: "Mè và vừng có khác nhau không?",
+        answer: "Không khác. Mè và vừng là cùng một loại hạt. Người miền Nam gọi là mè, người miền Bắc gọi là vừng.",
+      },
       {
         question: "Mè đen có phải là vừng đen không?",
         answer: "Phải. Mè và vừng là cùng một loại hạt, miền Nam gọi là mè, miền Bắc gọi là vừng.",

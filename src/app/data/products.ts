@@ -12,6 +12,10 @@ export interface Product {
     about?: string[];
     /** Câu hỏi thường gặp của khách về loại hàng này. */
     faq?: { question: string; answer: string }[];
+    /** Tiêu đề riêng hiện trên Google, thay cho tiêu đề mặc định. */
+    seoTitle?: string;
+    /** Dòng mô tả riêng hiện trên Google. Viết {gia} để chèn giá ghi trên trang. */
+    seoDescription?: string;
 }
 
 export const PRODUCTS: Product[] = [
@@ -55,6 +59,20 @@ export const PRODUCTS: Product[] = [
             '/products/dau-xanh-ca-co-vo.jpg',
             '/products/dau-xanh-ca-co-vo-1.jpeg',
         ],
+        about: [
+            "Đậu xanh cà vỏ là đậu xanh nguyên hạt đã được cà vỡ đôi, còn một phần vỏ xanh. Có nơi gọi là đậu xanh cà hoặc đậu xanh cà còn vỏ.",
+            "Hạt đã vỡ đôi nên nấu nhanh mềm hơn đậu nguyên hạt. Phần vỏ còn lại giữ vị bùi, nấu lên có màu ngà.",
+            "Đậu cà vỏ hợp nấu xôi đậu xanh, chè, cháo và sữa đậu xanh. Muốn nhân vàng, mịn để gói bánh hay nấu chè đánh thì nên dùng [đậu xanh tróc vỏ](/products/dau-xanh-troc-vo).",
+            "Hai loại khác nhau thế nào có trong bài [đậu xanh cà vỏ là gì](/kien-thuc/dau-xanh-ca-vo-la-gi).",
+        ],
+        faq: [
+            { question: "Đậu xanh cà vỏ giá bao nhiêu 1kg?", answer: "Giá tham khảo ghi ở đầu trang này. Giá đổi theo ngày và số lượng, bạn nhắn Zalo 0933650317 để có giá hôm nay. Lấy từ 50kg giá tốt hơn." },
+            { question: "Đậu xanh cà vỏ có cần ngâm không?", answer: "Nên ngâm từ 2 đến 4 tiếng cho hạt mau mềm. Nấu xôi thì ngâm đậu song song với nếp." },
+            { question: "Đậu xanh cà vỏ khác đậu xanh tróc vỏ thế nào?", answer: "Đậu cà vỏ còn một phần vỏ, nấu ra màu ngà. Đậu tróc vỏ đã sạch vỏ, hạt vàng, nấu lên mịn hơn." },
+            { question: "Mua đậu xanh cà vỏ sỉ ở đâu tại TP.HCM?", answer: "Kho Nông Sản Đậu ở 58 Trần Chánh Chiếu, phường Chợ Lớn, TP.HCM, mở cửa từ 7h đến 18h. Phí ship báo theo địa chỉ." },
+        ],
+        seoTitle: "Đậu xanh cà vỏ giá bao nhiêu 1kg? Giá sỉ tại Chợ Lớn, TP.HCM",
+        seoDescription: "Đậu xanh cà vỏ giá {gia} tại kho Chợ Lớn, TP.HCM. Hạt cà vỡ đôi còn vỏ, nấu nhanh mềm, hợp xôi, chè, cháo. Lấy từ 50kg giá tốt hơn, nhắn Zalo 0933650317.",
     },
     {
         id: 'dau-xanh-hat',
