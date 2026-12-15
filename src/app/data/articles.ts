@@ -13,6 +13,8 @@ export interface Article {
   title: string;
   description: string;
   published: string;
+  /** Ngày sửa nội dung gần nhất (YYYY-MM-DD). Bỏ trống nếu chưa sửa sau khi đăng. */
+  updated?: string;
   image: string;
   intro: string[];
   sections: ArticleSection[];
@@ -34,6 +36,7 @@ export const ARTICLES: Article[] = [
     description:
       'Cách làm giá đỗ bắt đầu từ hạt đậu: chọn đậu xanh hạt mới, to đều, ít lép, thử nảy mầm trước khi lấy số lượng lớn và vài lưu ý khi ủ. Đậu xanh sỉ tại Chợ Lớn.',
     published: '2026-11-17',
+    updated: '2026-12-04',
     image: '/products/dau-xanh-hat.png',
     intro: [
       'Cùng một cách ủ, mẻ đậu tốt cho giá mập và trắng. Mẻ đậu kém thì mầm lên không đều, nhiều hạt không nứt.',
@@ -299,6 +302,7 @@ export const ARTICLES: Article[] = [
     description:
       "Đậu nấu lagu là đậu trắng hạt to, hay gọi là đậu trắng Đà Lạt. Cách chọn hạt, ngâm bao lâu, hầm thế nào để hạt mềm bùi mà không nát. Đậu trắng sỉ Chợ Lớn, TP.HCM.",
     published: '2026-11-27',
+    updated: '2026-12-13',
     image: "/products/dau-trang-lagu-ngang.jpg",
     intro: [
       "Đậu nấu lagu là đậu trắng hạt to, còn gọi là đậu trắng Đà Lạt. Hạt to, vỏ mỏng, hầm lên bở và bùi.",
@@ -409,6 +413,7 @@ export const ARTICLES: Article[] = [
     description:
       "Gói bánh chưng, bánh tét Tết 2027 nên dùng đậu xanh tróc vỏ hay cà vỏ, ngâm bao lâu, mỗi bánh cần bao nhiêu đậu, 100 bánh cần mấy ký. Đậu xanh sỉ Chợ Lớn, TP.HCM.",
     published: '2026-11-28',
+    updated: '2026-12-12',
     image: "/products/dau-xanh-troc-vo-ngang.jpg",
     intro: [
       "Tết Nguyên đán 2027 rơi vào thứ Bảy, ngày 6/2/2027. Nhà gói bánh và cơ sở làm bánh bán Tết thường lo nguyên liệu từ đầu tháng Chạp.",
@@ -559,6 +564,7 @@ export const ARTICLES: Article[] = [
     description:
       "Nấu chè mè đen nên chọn mè đen Việt Nam hay mè nhập khẩu. Cách nhận biết mè nhuộm, cách rang và nấu chè mè đen sánh mịn. Mè đen sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-11-28',
+    updated: '2026-12-04',
     image: "/products/me-den.jpeg",
     intro: [
       "Chè mè đen ngon cần mè thơm, béo và sạch. Mè chọn sai thì chè nhạt mùi, có khi còn phai màu đen ra nồi.",
@@ -616,6 +622,7 @@ export const ARTICLES: Article[] = [
     description:
       "Đậu đen xanh lòng khác đậu đen lòng trắng thế nào. Cách nhận biết hạt, nấu chè, rang đậu đen xanh lòng nấu nước uống. Đậu đen sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-11-28',
+    updated: '2026-12-04',
     image: "/products/dau-den-xanh-long-ngang.jpg",
     intro: [
       "Đậu đen xanh lòng là loại đậu đen vỏ đen bóng, cắn ra ruột màu xanh. Loại này được quán chè và người rang trà đậu đen chuộng nhất.",
@@ -759,6 +766,7 @@ export const ARTICLES: Article[] = [
     description:
       "Đậu xanh tróc vỏ (đậu xanh không vỏ) giá sỉ bao nhiêu một ký, loại 1 và loại 2 dùng món gì, lấy bao nhiêu thì có giá tốt, phí ship tính sao. Bán sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-12-01',
+    updated: '2026-12-04',
     image: "/products/dau-xanh-troc-vo-ngang.jpg",
     intro: [
       "Quán chè, tiệm bánh và cơ sở gói bánh hỏi cửa hàng nhiều nhất ba điều: đậu xanh tróc vỏ giá bao nhiêu một ký, lấy bao nhiêu thì có giá sỉ, và phí ship tính sao.",
@@ -984,6 +992,7 @@ export const ARTICLES: Article[] = [
     description:
       "Đậu trắng bi (đậu mắt cua) là đậu gì, khác đậu trắng nấu lagu ra sao, nấu chè đậu trắng và xôi đậu trắng thế nào cho bở. Bán sỉ tại Chợ Lớn, TP.HCM.",
     published: '2026-12-02',
+    updated: '2026-12-04',
     image: "/products/dau-trang-bi.jpeg",
     intro: [
       "Đậu trắng bi là loại đậu quán chè miền Nam dùng nhiều, nhưng nhiều người hay nhầm với đậu trắng hạt to nấu lagu.",
@@ -1058,6 +1067,7 @@ export const ARTICLES: Article[] = [
     description:
       "Mè và vừng là cùng một loại hạt, chỉ khác tên gọi miền Nam và miền Bắc. Mè đen và mè trắng khác nhau ở mùi vị, màu và món dùng. Loại nào tốt hơn, chọn mè ngon thế nào.",
     published: '2026-12-04',
+    updated: '2026-12-13',
     image: "/products/me-trang.jpg",
     intro: [
       "Mè và vừng không khác nhau. Đây là cùng một loại hạt, miền Nam gọi là mè, miền Bắc gọi là vừng.",

@@ -280,3 +280,5 @@ a:hover { text-decoration-color: var(--color-accent); }
 /* Link nằm trong đoạn văn bài viết, trang sản phẩm và danh sách bài liên quan: màu xanh, gạch chân để khách biết bấm được */
 .post p a, .related__list a { color: var(--color-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 .post p a:hover, .related__list a:hover { text-decoration-thickness: 2px; }
+
+.post__meta { margin-top: calc(-1 * var(--space-sm)); margin-bottom: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }

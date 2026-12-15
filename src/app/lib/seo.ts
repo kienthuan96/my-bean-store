@@ -74,3 +74,27 @@ export function buildBreadcrumbJsonLd(product: Product, productUrl: string) {
     ],
   };
 }
+
+/** Bỏ dạng [chữ](/link) để còn chữ thường cho máy đọc. */
+export function plainText(text: string): string {
+  return text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+}
+
+/** Đánh dấu phần Câu hỏi thường gặp để Google và các công cụ AI đọc được. */
+export function buildFaqJsonLd(faq: { question: string; answer: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: plainText(item.answer) },
+    })),
+  };
+}
+
+/** "2026-12-04" -> "04/12/2026" */
+export function formatDateVi(iso: string): string {
+  const [y, m, d] = iso.split('-');
+  return `${d}/${m}/${y}`;
+}

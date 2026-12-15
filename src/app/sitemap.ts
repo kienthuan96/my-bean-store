@@ -11,7 +11,7 @@ export default async function sitemap() {
 
   const articleUrls = ARTICLES.map((article) => ({
     url: `${SITE_URL}/kien-thuc/${article.slug}`,
-    lastModified: article.published,
+    lastModified: article.updated ?? article.published,
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }));

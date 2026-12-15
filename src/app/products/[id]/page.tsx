@@ -7,7 +7,7 @@ import type { Metadata } from 'next';
 import { PRODUCTS } from '../../data/products';
 import { getArticlesForProduct } from '../../data/articles';
 import { PHONE_NUMBER, SITE_URL } from '../../data/site';
-import { buildBreadcrumbJsonLd, buildProductJsonLd } from '../../lib/seo';
+import { buildBreadcrumbJsonLd, buildFaqJsonLd, buildProductJsonLd } from '../../lib/seo';
 import JsonLd from '../../../../components/JsonLd';
 import PriceText from '../../../../components/PriceText';
 import { PhoneButton, ZaloButton } from '../../../../components/ContactButtons';
@@ -78,6 +78,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
     <main id="main">
       <JsonLd data={buildProductJsonLd(product, productUrl)} />
       <JsonLd data={buildBreadcrumbJsonLd(product, productUrl)} />
+      {product.faq && product.faq.length > 0 && <JsonLd data={buildFaqJsonLd(product.faq)} />}
 
       {/* BREADCRUMB */}
       <nav className="crumbs" aria-label="Đường dẫn">

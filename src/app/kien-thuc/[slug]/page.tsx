@@ -8,6 +8,7 @@ import { BRAND_NAME, SITE_URL } from '../../data/site';
 import JsonLd from '../../../../components/JsonLd';
 import RichText from '../../lib/richText';
 import { imageAlt } from '../../data/imageAlts';
+import { buildFaqJsonLd, formatDateVi } from '../../lib/seo';
 import { PhoneButton, ZaloButton } from '../../../../components/ContactButtons';
 
 interface PageProps {
@@ -37,6 +38,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: article.title,
       description: article.description,
       publishedTime: article.published,
+      modifiedTime: article.updated ?? article.published,
       images: [{ url: article.image }],
     },
   };
@@ -67,7 +69,7 @@ export default async function ArticlePage({ params }: PageProps) {
     description: article.description,
     image: `${SITE_URL}${article.image}`,
     datePublished: article.published,
-    dateModified: article.published,
+    dateModified: article.updated ?? article.published,
     mainEntityOfPage: url,
     author: { '@type': 'Organization', name: BRAND_NAME, url: SITE_URL },
     publisher: { '@type': 'Organization', name: BRAND_NAME, url: SITE_URL },
@@ -87,6 +89,7 @@ export default async function ArticlePage({ params }: PageProps) {
     <main id="main">
       <JsonLd data={articleJsonLd} />
       <JsonLd data={breadcrumbJsonLd} />
+      {article.faq.length > 0 && <JsonLd data={buildFaqJsonLd(article.faq)} />}
 
       <nav className="crumbs" aria-label="Đường dẫn">
         <ol className="wrap crumbs__list">
@@ -101,6 +104,14 @@ export default async function ArticlePage({ params }: PageProps) {
       <article className="section">
         <div className="wrap post">
           <h1 className="post__title">{article.title}</h1>
+          <p className="post__meta">
+            Đăng ngày <time dateTime={article.published}>{formatDateVi(article.published)}</time>
+            {article.updated && (
+              <>
+                {' · '}Cập nhật <time dateTime={article.updated}>{formatDateVi(article.updated)}</time>
+              </>
+            )}
+          </p>
 
           <div className="frame post__photo">
             <Image
